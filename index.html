@@ -14,65 +14,192 @@
 <header><div><div class="brand">BRAIN PLAYGROUND / 脑洞游乐场</div></div><button id="exit" class="small plain top-reset" hidden>退出测试</button></header>
 <section id="welcome" class="panel hero"><div class="hero-art" aria-hidden="true">05<span>?</span></div><div class="hero-content"><div class="challenge-tag">5 题挑战</div><h1>就5道题，<br>你敢保证<span class="hero-em">全对？</span></h1><p>看着都挺简单。做完再说。</p><button id="start" class="primary start">不服来战 <span aria-hidden="true">→</span></button></div></section>
 <section id="test" hidden><div class="toolbar"><strong id="status"></strong><span id="progressText"></span></div><div class="bar" role="progressbar" aria-label="作答进度" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0"><div id="progress" style="width:0%"></div></div><nav class="numbers" id="numbers" aria-label="题号"></nav><section class="panel" id="question"></section><div class="nav"><button id="prev">← 上一题</button><button id="next" class="primary">下一题 →</button></div><p class="skipnote" id="navnote"></p></section>
-<section id="report" hidden><article class="report" id="reportCard"><div class="report-inner"><div class="report-kicker">BRAIN PLAYGROUND · OFFICIAL-LOOKING REPORT</div><h2>趣味行测成绩单</h2><div class="report-meta"><span id="serial"></span><span id="date"></span></div><div class="grade-row"><div><div class="award-label">本次测试成绩</div><div class="score" id="score"></div><div class="hint" id="scoreNote"></div></div><div class="stamp" aria-label="趣味认证印章"><div>趣味认证<span>阅卷完毕</span></div></div></div><div class="award"><div class="award-label">系统认证称号</div><div class="award-title" id="award"></div><div class="award-en" id="awardEn"></div></div><table class="report-table"><thead><tr><th scope="col">测试项目</th><th scope="col">首次作答评定</th></tr></thead><tbody id="ratings"></tbody></table><div class="comment"><h3>阅卷老师评语</h3><p id="comment"></p></div><div id="badgesArea" hidden><div class="award-label" style="margin-top:15px">附加成就</div><div class="badges" id="badges"></div></div><div class="disclaimer">纯属娱乐 · 称号不代表实际能力、智力或公考水平</div></div></article><div class="report-actions"><button id="copy">复制成绩单</button><button id="print">打印 / 保存 PDF</button><button id="restart" class="primary" style="grid-column:1/-1">再测一次 →</button></div><p class="statusmsg" id="copyStatus" role="status"></p><details class="panel review"><summary>查看答题记录与参考答案</summary><div id="reviewItems"></div></details></section>
+<section id="report" hidden><article class="report" id="reportCard"><div class="report-inner"><div class="report-kicker">BRAIN PLAYGROUND · OFFICIAL-LOOKING REPORT</div><h2>文字脑洞成绩单</h2><div class="report-meta"><span id="serial"></span><span id="date"></span></div><div class="grade-row"><div><div class="award-label">本次测试成绩</div><div class="score" id="score"></div><div class="hint" id="scoreNote"></div></div><div class="stamp" aria-label="趣味认证印章"><div>趣味认证<span>阅卷完毕</span></div></div></div><div class="award"><div class="award-label">系统认证称号</div><div class="award-title" id="award"></div><div class="award-en" id="awardEn"></div></div><table class="report-table"><thead><tr><th scope="col">测试项目</th><th scope="col">首次作答评定</th></tr></thead><tbody id="ratings"></tbody></table><div class="comment"><h3>阅卷老师评语</h3><p id="comment"></p></div><div id="badgesArea" hidden><div class="award-label" style="margin-top:15px">附加成就</div><div class="badges" id="badges"></div></div><div class="disclaimer">纯属娱乐 · 称号不代表实际能力、智力或公考水平</div></div></article><div class="report-actions"><button id="copy">复制成绩单</button><button id="print">打印 / 保存 PDF</button><button id="restart" class="primary" style="grid-column:1/-1">再测一次 →</button></div><p class="statusmsg" id="copyStatus" role="status"></p><details class="panel review"><summary>查看答题记录与参考答案</summary><div id="reviewItems"></div></details></section>
 </main>
 <dialog id="modal" aria-labelledby="roast"><div class="modalbody"><div class="modalhead"><span class="verdict" id="verdict"></span><button class="close" id="close" aria-label="关闭点评">×</button></div><div class="roast" id="roast"></div><button id="reveal" class="reveal" hidden aria-expanded="false" aria-controls="solution">查看参考答案与解析 ▾</button><div id="solution" class="solution" hidden><strong id="correct"></strong><p id="why"></p><p class="hint" id="source"></p></div><div class="modalfoot"><button id="retry">← 返回重选</button><button id="continue" class="primary">下一题 →</button></div></div></dialog>
 <script>
 'use strict';
 const letters='ABCD';
 const questions=[
-{cat:'语言辨析',stem:'枇杷：琵琶\n以下哪组词语的关系与题干最相似？',opts:['融化：熔化','制服（动词）：制伏','攻击：功绩','沉静：沉寂'],ans:2,why:'枇杷与琵琶读音相同，含义完全不同。攻击与功绩读音相近（声调不同），含义也不同；其余三组词语的含义都较为接近。按语义关系，C 最相似。',source:'来源：用户提供的示例，补充词性限定。',roasts:['一盘水果，一件乐器，你愣是给它们融到一起了。','枇杷制服了琵琶？好一个水果界的武打片。','不错，没被字面意思忽悠。没关系就是没关系，非得给人家介绍对象干什么？','沉静，沉寂，沉默。挺好，现在轮到我沉默了。'],pass:'拒绝强行建立联系',fail:'跨界联想过于积极'},
-{cat:'数量关系',stem:'两件商品均卖120元，一件赚20%，另一件亏20%。总体盈亏如何？',opts:['不赚不亏','赚10元','亏20元','亏10元'],ans:3,why:'盈利率、亏损率均以成本为基数。两件商品成本分别为120÷1.2＝100元和120÷0.8＝150元。总收入240元，总成本250元，亏10元。',source:'来源：经典盈亏问题改编。',roasts:['正20%，负20%，直接抵消。好一个朴素的商业奇才，老板看了连夜收回财务权限。','居然还能赚钱？这份财务报表连老板看了都不好意思签字。','亏钱的方向找对了，但怎么还主动多亏十块？嫌老板不够惨？','可以啊，百分比后面还有个分母这件事，居然被你发现了。财务部保住了。'],pass:'财务系统运行正常',fail:'账目暂不予审批'},
-{cat:'物理推理',stem:'把漂浮小船上的石头扔进湖里，石头沉底。水面恢复平静后，湖面会怎样？',opts:['下降','上升','不变','取决于石头大小'],ans:0,why:'石头在船上时，新增排水体积等于石头重量除以水的重度；沉底时只排开自身的体积。石头密度比水大，后者更小，所以水面下降。假设湖水无流失、船仍漂浮且石头完全浸没。',source:'来源：经典浮力反直觉问题改编。',roasts:['好家伙，阿基米德本人来了。失敬失敬，您先坐。','石头扔进水里，水就涨。生活经验很丰富，就是把船忘得挺彻底。','石头换了个地方，万事万物保持不变。物理学界就需要这种追求和平的答案。','开始研究石头尺寸了是吧？要不要再给它做个CT？'],pass:'遵守地球物理规律',fail:'浮力理论有待协调'},
-{cat:'逻辑判断',stem:'甲、乙、丙比赛，只有一个第一名。\n甲：乙是第一。\n乙：丙是第一。\n丙：我不是第一。\n只有一人说真话，谁一定不是第一？',opts:['甲','乙','丙','无法确定'],ans:1,why:'如果乙第一，甲与丙都说真话，违反条件。甲第一时仅丙说真话；丙第一时仅乙说真话。因此乙一定不是第一。',source:'来源：原创真假话推理题。',roasts:['甲甚至都没替自己说句话，就被淘汰了。好无情的裁判。','三个人说了半天，居然真让你找出有用的信息了。有点东西。','丙说自己不是第一，你就把他安排出局了。丙对这份信任表示满意。','无法确定。四个字交上来，连三种可能性都不用审了，好高效。'],pass:'具备证词核查意识',fail:'证词审核尚未通过'},
-{cat:'视觉推理',stem:'以下哪组箭头整体旋转180°后，与原图完全相同？',opts:['↑ → ↓ ←','↑ ↓ ← →','↑ ← → ↓','↑ ← ↓ →'],art:true,ans:2,why:'整体转180°时，四个箭头的排列顺序会反过来，每个箭头的方向也会反转。C从右往左读并反转方向后仍为 ↑ ← → ↓，其他三组均不同。',source:'来源：原创视觉推理题。',roasts:['旋转了，但没完全旋转。箭头是不是有自己的工作安排？','四个方向都认识，组合在一起就开始各走各的。','眼睛和脑子终于达成战略合作。不错，继续保持。','建议转的是图，不是人生方向。实在不行，把手机倒过来。'],pass:'视觉部门验收通过',fail:'旋转方案退回修改'}];
-// Each of the 32 first-attempt patterns has its own title and commentary. Bit i corresponds to question i+1.
+{cat:'同音类比',stem:'枇杷：琵琶\n以下哪组词语的关系与题干最相似？',opts:['融化：熔化','制服（动词）：制伏','攻击：功绩','沉静：沉寂'],ans:2,why:'枇杷与琵琶读音相同，含义完全不同。攻击与功绩读音相近（声调不同），含义也不同；其余三组词语的含义都较为接近。按语义关系，C 最相似。',source:'来源：用户提供的示例，补充词性限定。',roasts:['一盘水果，一件乐器，你愣是给它们融到一起了。','枇杷制服了琵琶？好一个水果界的武打片。','不错，没被字面意思忽悠。没关系就是没关系，非得给人家介绍对象干什么？','沉静，沉寂，沉默。挺好，现在轮到我沉默了。'],pass:'拒绝强行建立联系',fail:'跨界联想过于积极'},
+{"cat": "非常规用途", "stem": "雨伞：遮阳\n以下哪组关系最相似？", "opts": ["台灯：照明", "硬币：开瓶", "菜刀：切菜", "冰箱：保鲜"], "ans": 1, "why": "雨伞遮阳，硬币开瓶，都是物品在干副业。其他三个选项都在老老实实上班。", "source": "来源：用户提供的题目。", "roasts": ["台灯不照明，难道负责氛围组年终汇报？你把说明书念得挺熟。", "可以，说明书没框住你的思路。硬币也算是跨行就业成功了。", "菜刀切菜，这份工作履历属实毫无惊喜。你再看看题目想考什么。", "冰箱听了都点头：对，这是我的本职工作。问题是，谁让你面试冰箱了？"], "fail": "说明书依赖程度偏高", "pass": "物品副业开发成功"},
+{"cat": "汉字结构", "stem": "蜘蛛：葡萄\n以下哪组关系最相似？", "opts": ["玻璃：蝴蝶", "书本：桌椅", "日月：山河", "花草：树木"], "ans": 0, "why": "关键并非词义，而是字形：“蜘蛛”的两个字都有虫字旁，“葡萄”的两个字都有草字头；“玻璃”两字都有玉字旁（王字旁的字形），“蝴蝶”两字都有虫字旁。其他选项不能同时满足两组词语内部各自共享偏旁的条件。", "source": "来源：用户提供的题目。", "roasts": ["有点东西。蜘蛛和葡萄都没来得及表演，你已经把汉字拆开查户口了。", "书本配桌椅，你是在选答案，还是给自习室采购？题目没让你装修。", "从蜘蛛一路想到日月山河，格局一下就打开了。可惜答案不讲究意境。", "看到葡萄就开始逛植物园了是吧？蜘蛛还在题干里等你呢。"], "fail": "词义联想抢占观察岗位", "pass": "偏旁部首一眼识破"},
+{"cat": "词义辨析", "stem": "找出以下词语与其含义不一致的一项。", "opts": ["踢皮球：推诿责任", "挖墙脚：稳固根基", "打折扣：减价促销", "敲边鼓：协助造势"], "ans": 1, "why": "“挖墙脚”比喻从根基上破坏、削弱他人，或挖走他人的人才，与“稳固根基”意思不符。A、D的比喻义匹配；C取“打折扣”的价格义，与折价销售相符。", "source": "来源：用户提供的题目，明确寻找词语与含义不一致的一项。", "roasts": ["踢皮球确实能推责任。你倒好，把一道本来挺清楚的题也踢出去了。", "漂亮，知道挖墙脚不是基建项目。施工队看完都放心了。", "打折扣和减价都被你判为不一致。商场促销部正在连夜修改词典。", "敲边鼓是在帮别人说话，这个搭配好端端的，你上来就是一锤。"], "fail": "语义施工方向待复核", "pass": "语义验收一次通过"},
+{"cat": "一字多义", "stem": "白纸：白跑\n以下哪组词语的关系最相似？", "opts": ["红旗：红花", "木桌：木椅", "高楼：高塔", "花盆：花钱"], "ans": 3, "why": "“白纸”的“白”表示颜色，“白跑”的“白”表示徒劳。同一个字在两个词里表达不同意思。D项“花盆”的“花”与植物有关，“花钱”的“花”表示用掉、支出；其余选项的共同首字在两词中意思基本相同。", "source": "来源：本轮原创。", "roasts": ["红旗红花配得倒挺喜庆。题目让你辨词义，你顺手办了个庆典。", "木桌木椅，家具搭配完全没毛病。就是试卷不负责送货上门。", "高楼高塔一起往上长，气势有了。你是不是只顾着看高度，没顾上看字？", "不错，同一个字换个岗位，你照样认识。字典今天算是遇上熟人了。"], "fail": "默认一字只有一个剧本", "pass": "同字异义切换自如"}];
 const awards={
-0:['人类思维多样性观察员','Zero-point Pioneer','五道题，五次与参考答案擦肩而过。感谢你为本卷提供了五个珍贵的反例。'],
-1:['人间清醒，其他待定','Selective Realist','唯一看透的是事物之间没有关系。至于其他四题，和正确答案确实也没什么关系。'],
-2:['人形Excel','Certified Human Spreadsheet','五道题，唯独涉及钱的那道答对了。很难不怀疑你的大脑装的是财务系统，而不是操作系统。建议遇事先建个表。'],
-4:['野生阿基米德','Unofficial Archimedes','本次陆地测试表现有待优化，但在水里展现出了惊人的天赋。建议优先安排涉水项目。'],
-8:['民间纪检委','Statement Inspector','谁在撒谎倒是查得明明白白，其他四个案子暂未结案。组织决定先保留你的调查权限。'],
-16:['肉眼显微镜','Human Microscope','视觉部门率先完成现代化，其他部门正在加紧建设。请勿催促。'],
-3:['文字与数字双修','Words & Numbers','字认得清，账也算得清。至于现实世界为什么这么运转，建议交给其他部门。'],
-5:['水上语言学家','Aquatic Linguist','水果和乐器分得开，石头和浮力也分得开。剩余三个领域暂不在本人的经营范围内。'],
-6:['理工科遗珠','STEM Survivor','账算对了，水位也算对了。今天的文科与视觉考核，统一列为选修。'],
-9:['人文社科在编人员','Humanities Division','语言和证词都过关，数理视觉部门暂时休假。本次报告建议归档至人文社科处。'],
-10:['精算型阴谋家','Actuarial Detective','钱算得准，话听得明白。剩下三个选项没能通过你的业务审核——也可能是你没通过它们。'],
-12:['水上调查专员','Aquatic Investigator','浮力查明了，证词查明了。其余三项调查工作，因经费不足暂缓。'],
-17:['字面与画面审查官','Text & Image Auditor','同音不同义、旋转不变形，都没能骗过你。其余三道题表示自己不是平面材料。'],
-18:['表格排版双料冠军','Spreadsheet Designer','账算对了，箭头也摆对了。这份报告至少可以做到数值准确、版面漂亮。'],
-20:['物理系视觉特派员','Physics Visual Unit','水里的事和图上的事都解决了。文字、数字和证词部分，请等待下一个工作日。'],
-24:['人形监控摄像头','Visual Detective','看得清，查得明。至于水果、商业账本和湖里的石头，它们已超出本摄像头的监控范围。'],
-7:['数理文字联合办公处','Applied Reasoning Unit','词语、账本和浮力一并拿下。证词与箭头的问题，已转交相关单位。'],
-11:['全能文员（物理豁免）','Office Generalist','字、账、证词都能审，剩下水位和箭头。办公室内业务熟练，外勤工作建议再培训。'],
-13:['陆地水域联合调查员','Field Investigator','词义、浮力、证词均已结案。财务账和旋转图形暂时留档，不影响本次出勤。'],
-14:['三项核心逻辑工程师','Logic Engineer','计算、物理、证词都通过了。语言和视觉两个接口尚未适配。'],
-19:['图文财务一体机','Office All-in-One','字看得懂，钱算得清，图转得明白。至于物理和证词，暂不属于办公设备保修范围。'],
-21:['观察型非财务人才','Observational Specialist','词语、石头、箭头全看明白了。账本和证词却有自己的想法。'],
-22:['人形工业机器人','Human Industrial Robot','计算、物理、图形全部过关。自然语言和人类证词模块正在更新，请勿拔电源。'],
-25:['人类行为审查专员','Human Affairs Auditor','词语、证词、图形都没能蒙混过关。数字和石头成功逃过了本次审查。'],
-26:['数据与证词核查员','Data & Evidence Auditor','账算得准，话查得清，图也转得对。水果和石头因不在审计清单中暂缓处理。'],
-28:['野外侦查三项冠军','Field Operations Specialist','浮力、证词、视觉三项全部达标。语言与财务业务建议由后勤保障。'],
-15:['理论过关，旋转待定','Rotation Pending','前四项顺利通过，最后四个箭头居然守住了自己的阵地。建议把试卷转过来再看一眼。'],
-23:['反诈宣传特邀听众','Fraud Prevention Trainee','四个部门正常运转，唯独三个人的证词成功制造了行政混乱。建议加开一次证词审核培训。'],
-27:['地球物理临时访客','Visiting Earthling','四道题都过了，偏偏那块石头不同意。地球物理部门发来一份待补签的协议。'],
-29:['财务部暂不录用','Finance Department Reject','四道题都过关，只有账没算清楚。公司决定继续营业，但暂不开放你的报销权限。'],
-30:['万物关系研究所所长','Connection Enthusiast','四道题都过关，偏偏不肯放过枇杷和琵琶。万物皆有关联，唯独本题答案例外。'],
-31:['在逃命题组成员','Suspected Exam Author','五道题全部答对。经研究决定，暂不追究你疑似提前接触试卷的行为。阅卷组今天毫无工作成就感。']};
+  "0": [
+    "参考答案绝缘体",
+    "Answer Repellent",
+    "五道题，成功绕开五个正确答案。命题组建议研究一下你的避险路线，实在过于精准。"
+  ],
+  "1": [
+    "人间清醒，其他待定",
+    "Selective Realist",
+    "枇杷和琵琶没关系，你看得很清楚。剩下四道题，你和正确答案也保持了同样的距离。"
+  ],
+  "2": [
+    "民间副业发明家",
+    "Side Hustle Inventor",
+    "五道题只答对了物品副业那道。看来硬币能不能开瓶，比汉字怎么回事更值得你的关注。"
+  ],
+  "4": [
+    "行走的新华字典（偏旁版）",
+    "Radical Specialist",
+    "一眼拆穿蜘蛛葡萄，其他四题却没办成。建议先开放偏旁部首功能，完整版本后续更新。"
+  ],
+  "8": [
+    "成语工程监理",
+    "Idiom Inspector",
+    "唯一通过的是挖墙脚验收。四个部门暂未通过考核，但至少没人敢把挖墙脚当基建。"
+  ],
+  "16": [
+    "汉字兼职经纪人",
+    "Word Talent Agent",
+    "只识破了一个字的两份工作。剩下四题的正确答案，暂时还没签进你的经纪公司。"
+  ],
+  "3": [
+    "不务正业关系破译员",
+    "Unorthodox Analyst",
+    "水果和乐器没被硬凑，硬币也找到了副业。至于汉字内部和词义，今天先不营业。"
+  ],
+  "5": [
+    "字面关系考古队",
+    "Character Archaeologist",
+    "两个生僻组合都看出了门道。工具用途、惯用语和一字多义已移交其他发掘小组。"
+  ],
+  "6": [
+    "工具箱里的字典",
+    "Toolbox Lexicographer",
+    "硬币的副业懂了，蜘蛛的偏旁也懂了。这套知识组合，工具间和语文办公室都在争取。"
+  ],
+  "7": [
+    "非典型题库破案组",
+    "Unorthodox Detective",
+    "同音陷阱、物品副业、偏旁暗号全部识破。最后两题表示：正经看词义的时候，到我们主场了。"
+  ],
+  "9": [
+    "关系鉴定兼施工监理",
+    "Relation Inspector",
+    "既拒绝枇杷琵琶乱配对，又及时叫停挖墙脚工程。其余业务因人员不足暂停受理。"
+  ],
+  "10": [
+    "跨界用途审计员",
+    "Usage Auditor",
+    "硬币开瓶和挖墙脚都审得明白。字形、字音和多义业务请改日预约。"
+  ],
+  "11": [
+    "民间语义工程队",
+    "Semantic Engineer",
+    "会看关系，会开发用途，也没被挖墙脚骗到。偏旁和一字多义暂不在本轮施工范围。"
+  ],
+  "12": [
+    "文字结构验收员",
+    "Character Inspector",
+    "偏旁与词义均通过验收。其余三项虽然有想法，但本次未能提供合格文件。"
+  ],
+  "13": [
+    "语文课代表·限量版",
+    "Limited Edition Monitor",
+    "字音、偏旁、惯用语都审得不错。唯独工具副业和一字多义，课代表决定暂缓讲解。"
+  ],
+  "14": [
+    "跨界拆字施工队",
+    "Cross-domain Builder",
+    "会找另类用途，会拆字，还会验成语。至于两个词为什么没关系、一个字为什么有两种意思，尚待专案研究。"
+  ],
+  "15": [
+    "字典全能选手·多义补丁待安装",
+    "Lexicon Patch Pending",
+    "前四题全过，最后却被一个字的两份工作拦住了。更新补丁之后再来挑战。"
+  ],
+  "17": [
+    "字音字义双料侦探",
+    "Word Detective",
+    "同音不同义和同字不同义都被识破。工具、字形、惯用语三组线索暂未归案。"
+  ],
+  "18": [
+    "跨界就业指导中心",
+    "Career Adviser",
+    "硬币能开瓶，“花”也能花钱。你是来做题的，还是来替工具和汉字找副业的？"
+  ],
+  "19": [
+    "日常语言跨界专家",
+    "Everyday Linguist",
+    "词义、用途、一字多义三项出色。偏旁和成语两关，建议少一点自由发挥。"
+  ],
+  "20": [
+    "汉字人事部主管",
+    "Character HR",
+    "偏旁认亲、一个字兼职，你都管得明白。至于剩下三题，还在试用期。"
+  ],
+  "21": [
+    "字典里的隐藏关卡玩家",
+    "Lexicon Explorer",
+    "词义关系、字形暗号、同字异义都没难住你。请把对字典的热爱也分一点给雨伞和成语。"
+  ],
+  "22": [
+    "文字与工具跨界大师",
+    "Cross-domain Specialist",
+    "物品副业、偏旁结构、一字多义联手过关。另两道答案决定保留自己的独立性。"
+  ],
+  "23": [
+    "施工图纸唯一漏审人",
+    "Idiom Review Pending",
+    "四道题都过了，唯独把挖墙脚这项工程批准了。请在开工前补办语义审核。"
+  ],
+  "24": [
+    "严肃语文质检员",
+    "Language Auditor",
+    "成语与一字多义均过关。碰到毫无关系的组合和工具偏门用途时，质检系统暂时拒绝接单。"
+  ],
+  "25": [
+    "语义缝隙捕手",
+    "Semantic Detective",
+    "同音、惯用语、一字多义都没放过。偏旁和工具那两道，成功溜出你的审查范围。"
+  ],
+  "26": [
+    "用法开发部部长",
+    "Usage Director",
+    "工具怎么用、成语怎么用、字怎么用，你都安排妥当。可惜枇杷琵琶和蜘蛛葡萄不归用法开发部管。"
+  ],
+  "27": [
+    "全能文员·偏旁豁免",
+    "Radical Exemption",
+    "四道题全过，就败在蜘蛛葡萄。汉字部件这一块，建议下次别只看整词。"
+  ],
+  "28": [
+    "汉字质检三连冠",
+    "Character QA",
+    "字形、惯用语和一字多义全部验收通过。水果乐器和工具用途暂时列为跨部门疑难事项。"
+  ],
+  "29": [
+    "标准用法忠实用户",
+    "Manual Loyalist",
+    "四道题没难住你，雨伞副业却没能通过审核。说明书写什么就做什么，优秀员工无疑。"
+  ],
+  "30": [
+    "万物关系研究所所长",
+    "Connection Enthusiast",
+    "其余四关全过，唯独不肯放过枇杷和琵琶。没关系的事都能安排一门亲，业务能力令人敬佩。"
+  ],
+  "31": [
+    "在逃命题组成员",
+    "Suspected Exam Author",
+    "五道题全对。经研究决定，暂不追究你疑似提前接触试卷的行为。阅卷组今日业绩为零。"
+  ]
+};
 const $=id=>document.getElementById(id);let current=0,records=[],started=0,finished=false,reportData=null;const modal=$('modal');
 function node(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e;}
 function showScreen(id){for(const x of ['welcome','test','report'])$(x).hidden=x!==id;$('exit').hidden=id!=='test';window.scrollTo(0,0);}
 function start(){records=questions.map(()=>({first:null,last:null,attempts:[],revealed:false,firstMs:null,enteredAt:null}));current=0;started=Date.now();finished=false;reportData=null;showScreen('test');render();}
-function arrows(s){const wrap=node('span','arrowset');wrap.setAttribute('aria-label',s);const deg={'↑':0,'→':90,'↓':180,'←':270};for(const c of s.split(' ')){const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 30 30');svg.setAttribute('aria-hidden','true');const p=document.createElementNS(svg.namespaceURI,'path');p.setAttribute('d','M15 25 V5 M7 13 L15 5 L23 13');p.setAttribute('fill','none');p.setAttribute('stroke','currentColor');p.setAttribute('stroke-width','2.4');p.setAttribute('stroke-linecap','round');p.setAttribute('stroke-linejoin','round');p.setAttribute('transform',`rotate(${deg[c]} 15 15)`);svg.append(p);wrap.append(svg);}return wrap;}
 function answered(){return records.filter(r=>r.first!==null).length;}
-function render(){const q=questions[current],r=records[current];if(r.enteredAt===null)r.enteredAt=Date.now();$('status').textContent=`第 ${current+1} / 5 题`;$('progressText').textContent=`已作答 ${answered()} / 5`;$('progress').style.width=`${answered()*20}%`;$('progress').parentElement.setAttribute('aria-valuenow',answered());$('numbers').replaceChildren();records.forEach((v,i)=>{let b=node('button',`${i===current?'current ':''}${v.first!==null?'answered':''}`,String(i+1).padStart(2,'0'));b.setAttribute('aria-label',`第${i+1}题${v.first!==null?'，已作答':''}`);if(i===current)b.setAttribute('aria-current','step');b.onclick=()=>{current=i;render();};$('numbers').append(b);});const panel=$('question');panel.replaceChildren();const head=node('div','questionhead');head.append(node('span','eyebrow','单项选择题'),node('span','qid',`${String(current+1).padStart(2,'0')} / 05`));panel.append(head,node('div','stem',q.stem));const opts=node('div','opts');q.opts.forEach((text,i)=>{const b=node('button','opt'+(r.last===i?' selected':''));b.setAttribute('aria-pressed',String(r.last===i));b.append(node('span','letter',letters[i]));if(q.art)b.append(arrows(text));else b.append(node('span','opttext',text));b.onclick=()=>choose(i);opts.append(b);});panel.append(opts);$('prev').disabled=current===0;$('next').textContent=current===4?'交卷 →':'下一题 →';$('navnote').textContent=current===4&&answered()<5?`还有 ${5-answered()} 道题未作答，交卷前请完成。`:'';}
+function render(){const q=questions[current],r=records[current];if(r.enteredAt===null)r.enteredAt=Date.now();$('status').textContent=`第 ${current+1} / 5 题`;$('progressText').textContent=`已作答 ${answered()} / 5`;$('progress').style.width=`${answered()*20}%`;$('progress').parentElement.setAttribute('aria-valuenow',answered());$('numbers').replaceChildren();records.forEach((v,i)=>{let b=node('button',`${i===current?'current ':''}${v.first!==null?'answered':''}`,String(i+1).padStart(2,'0'));b.setAttribute('aria-label',`第${i+1}题${v.first!==null?'，已作答':''}`);if(i===current)b.setAttribute('aria-current','step');b.onclick=()=>{current=i;render();};$('numbers').append(b);});const panel=$('question');panel.replaceChildren();const head=node('div','questionhead');head.append(node('span','eyebrow','单项选择题'),node('span','qid',`${String(current+1).padStart(2,'0')} / 05`));panel.append(head,node('div','stem',q.stem));const opts=node('div','opts');q.opts.forEach((text,i)=>{const b=node('button','opt'+(r.last===i?' selected':''));b.setAttribute('aria-pressed',String(r.last===i));b.append(node('span','letter',letters[i]));b.append(node('span','opttext',text));b.onclick=()=>choose(i);opts.append(b);});panel.append(opts);$('prev').disabled=current===0;$('next').textContent=current===4?'交卷 →':'下一题 →';$('navnote').textContent=current===4&&answered()<5?`还有 ${5-answered()} 道题未作答，交卷前请完成。`:'';}
 function choose(i){if(finished||modal.open)return;const q=questions[current],r=records[current];if(r.first===null){r.first=i;r.firstMs=Date.now()-r.enteredAt;}r.last=i;r.attempts.push(i);render();$('verdict').className='verdict'+(i===q.ans?'':' bad');$('verdict').textContent=i===q.ans?'答对了':'答错了';$('roast').textContent=q.roasts[i];$('correct').textContent=`参考答案：${letters[q.ans]} · ${q.opts[q.ans]}`;$('why').textContent=q.why;$('source').textContent=q.source;setReveal(false);$('reveal').hidden=!(i!==q.ans&&r.attempts.filter(x=>x!==q.ans).length>=2);$('continue').textContent=current===4?'交卷 →':'下一题 →';modal.showModal();document.body.classList.add('modal-open');$('close').focus();}
 function setReveal(open){if(open&&$('reveal').hidden)return;$('solution').hidden=!open;$('reveal').setAttribute('aria-expanded',String(open));$('reveal').textContent=open?'收起参考答案与解析 ▴':'查看参考答案与解析 ▾';if(open)records[current].revealed=true;}
 function closeModal(){if(modal.open)modal.close();document.body.classList.remove('modal-open');}
 function next(){closeModal();if(current<4){current++;render();window.scrollTo(0,0);}else if(answered()<5){current=records.findIndex(r=>r.first===null);render();$('navnote').textContent='请先完成这道未作答题。';window.scrollTo(0,0);}else finish();}
 function getBadges(mask){let a=[];if(records.every(r=>r.first===2))a.push('C位出道');if(records.every(r=>r.firstMs!==null&&r.firstMs<3000))a.push('闪电交卷');if(records.some(r=>new Set(r.attempts).size===4))a.push('穷举法高级工程师');if(records.some((r,i)=>{const firstCorrect=r.attempts.indexOf(questions[i].ans);return firstCorrect>=0&&new Set(r.attempts.slice(0,firstCorrect)).size===3;}))a.push('精准避开正确答案');if(records.every(r=>!r.revealed))a.push('不接受组织教育');if(records.every(r=>r.revealed))a.push('解析全勤奖');if(mask===0)a.push('反向满分');if(mask===31)a.push('阅卷组头号嫌疑人');return a;}
 function finish(){if(answered()!==5||finished)return;finished=true;let mask=0;records.forEach((r,i)=>{if(r.first===questions[i].ans)mask|=1<<i;});const n=records.filter((r,i)=>r.first===questions[i].ans).length;const finalN=records.filter((r,i)=>r.last===questions[i].ans).length;const [title,en,comment]=awards[mask];const badges=getBadges(mask);const serial=String(Math.floor(Math.random()*900000)+100000);const date=new Date().toLocaleDateString('zh-CN');reportData={n,finalN,title,en,comment,badges,serial,date};$('serial').textContent=`试卷编号 NO.${serial}`;$('date').textContent=`评阅日期 ${date}`;$('score').replaceChildren(document.createTextNode(String(n*20)+' '),node('small','', '/ 100'));$('scoreNote').textContent=`首次答对 ${n} / 5 题 · 重选后 ${finalN} / 5 题`;$('award').textContent=title;$('awardEn').textContent=en;$('comment').textContent=comment;$('ratings').replaceChildren();questions.forEach((q,i)=>{const ok=records[i].first===q.ans;const tr=node('tr');tr.append(node('td','',q.cat),node('td',ok?'right':'wrong',(ok?'✓ ':'× ')+(ok?q.pass:q.fail)));$('ratings').append(tr);});$('badges').replaceChildren();badges.forEach(b=>$('badges').append(node('span','badge',b)));$('badgesArea').hidden=!badges.length;$('copyStatus').textContent='';$('reviewItems').replaceChildren();questions.forEach((q,i)=>{let r=records[i];let item=node('div','reviewitem');item.append(node('strong','',`${i+1}. ${q.cat}`),node('p','',q.stem),node('p',r.first===q.ans?'right':'wrong',`首次选择：${letters[r.first]} · ${q.opts[r.first]}（${r.first===q.ans?'正确':'错误'}）`),node('p','hint',`最终选择：${letters[r.last]} · ${q.opts[r.last]}`),node('p','',q.roasts[r.first]));let d=node('details');d.append(node('summary','','展开参考答案'),node('p','right',`参考答案：${letters[q.ans]} · ${q.opts[q.ans]}`),node('p','',q.why),node('p','hint',q.source));item.append(d);$('reviewItems').append(item);});document.querySelector('.review').open=false;showScreen('report');}
-async function copy(){if(!reportData)return;const d=reportData;const txt=`脑洞游乐场 · 趣味行测成绩单\n首次成绩：${d.n*20}/100（${d.n}/5）\n系统认证：${d.title}\n阅卷评语：${d.comment}\n${d.badges.length?'附加成就：'+d.badges.join('、')+'\n':''}纯属娱乐，不代表实际能力。`;try{if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(txt);else{const t=node('textarea');t.value=txt;t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();if(!ok)throw Error('copy');}$('copyStatus').textContent='成绩单文字已复制。';}catch(e){$('copyStatus').textContent='浏览器不支持直接复制，可截图分享成绩单。';}}
+async function copy(){if(!reportData)return;const d=reportData;const txt=`脑洞游乐场 · 文字脑洞成绩单\n首次成绩：${d.n*20}/100（${d.n}/5）\n系统认证：${d.title}\n阅卷评语：${d.comment}\n${d.badges.length?'附加成就：'+d.badges.join('、')+'\n':''}纯属娱乐，不代表实际能力。`;try{if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(txt);else{const t=node('textarea');t.value=txt;t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();if(!ok)throw Error('copy');}$('copyStatus').textContent='成绩单文字已复制。';}catch(e){$('copyStatus').textContent='浏览器不支持直接复制，可截图分享成绩单。';}}
 $('start').onclick=start;$('restart').onclick=start;$('exit').onclick=()=>{if(confirm('退出后，本轮答题记录将清空。确定退出？')){closeModal();showScreen('welcome');}};$('prev').onclick=()=>{if(current>0){current--;render();}};$('next').onclick=next;$('continue').onclick=next;$('retry').onclick=closeModal;$('close').onclick=closeModal;$('reveal').onclick=()=>setReveal($('solution').hidden);modal.addEventListener('close',()=>document.body.classList.remove('modal-open'));modal.addEventListener('cancel',()=>document.body.classList.remove('modal-open'));$('copy').onclick=copy;$('print').onclick=()=>window.print();
 </script></body></html>
