@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f4f5ee"><title>就5道题，你敢保证全对？</title>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f4f5ee"><title>就7道题，你敢保证全对？</title>
 <style>
-:root{--ink:#252c29;--muted:#647269;--line:#dce3d8;--paper:#fffefa;--green:#285d49;--bg:#f4f5ee;--red:#a74738;--soft:#edf3e9}*{box-sizing:border-box}html{color-scheme:light}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65;-webkit-tap-highlight-color:transparent}main{max-width:780px;margin:auto;padding:30px 22px max(40px,env(safe-area-inset-bottom))}header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:25px}.brand{font-size:12px;font-weight:800;letter-spacing:.10em;color:var(--green)}.edition{font-size:11px;color:var(--muted);letter-spacing:.08em}.page-title{font-size:clamp(28px,5vw,40px);line-height:1.2;letter-spacing:-.035em;margin:0 0 8px}p{margin:8px 0}.muted,.hint{color:var(--muted)}.hint{font-size:13px}.intro{margin-bottom:22px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,4vw,34px);box-shadow:0 8px 28px #263b250b}.eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:.12em}h2{font-size:clamp(23px,4vw,30px);line-height:1.3;margin:10px 0 13px}h3{margin:0;font-size:17px}button{font:inherit;cursor:pointer;min-height:44px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:10px;padding:10px 15px;touch-action:manipulation}button:focus-visible,summary:focus-visible{outline:3px solid #759c80;outline-offset:3px}button:disabled{opacity:.45;cursor:default}.primary{background:var(--green);color:#fff;border-color:var(--green);font-weight:700}.primary:hover:not(:disabled){background:#194b38}.plain{background:transparent}.small{font-size:13px;padding:8px 12px}button:hover:not(.primary):not(:disabled){border-color:#819e89;background:#f2f6ef}.start{width:100%;margin-top:22px;min-height:52px}.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:23px 0 18px}.spec{background:#f5f7f1;border:1px solid #e6ebe1;padding:13px 9px;border-radius:10px;text-align:center}.spec b{display:block;color:var(--green);font-size:19px;line-height:1.3}.spec span{font-size:12px;color:var(--muted)}.rulebox{font-size:14px;border-top:1px solid var(--line);padding-top:15px}.toolbar,.nav{display:flex;justify-content:space-between;align-items:center;gap:10px}.toolbar{font-size:13px;color:var(--muted)}.toolbar strong{color:var(--green)}.bar{height:6px;background:#e1e7dd;border-radius:9px;overflow:hidden;margin:10px 0 16px}.bar div{height:100%;background:#4c8669;transition:width .2s}.numbers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:0 0 18px}.numbers button{min-height:44px;padding:6px;font-size:14px}.numbers .current{outline:2px solid var(--green);outline-offset:1px}.numbers .answered{background:#dfebe0;color:var(--green)}.questionhead{display:flex;justify-content:space-between;align-items:center;gap:10px}.qid{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}.stem{font-size:clamp(19px,3vw,23px);font-weight:650;line-height:1.55;white-space:pre-line;margin:16px 0 22px;overflow-wrap:anywhere}.opts{display:grid;gap:10px}.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;min-height:58px;padding:13px 14px;background:white}.letter{display:grid;place-items:center;flex:0 0 32px;height:32px;border:1px solid var(--line);border-radius:7px;font-weight:700;color:var(--muted)}.opt.selected{border-color:var(--green);background:#e9f1e7}.opt.selected .letter{color:white;background:var(--green);border-color:var(--green)}.opttext{min-width:0;overflow-wrap:anywhere}.arrowset{display:flex;align-items:center;gap:clamp(9px,3vw,18px)}.arrowset svg{width:28px;height:28px;display:block;flex:none}.nav{margin:18px 0}.nav button{flex:1}.foot{font-size:12px;color:var(--muted);margin-top:22px;text-align:center}.top-reset{min-height:40px}.hidden,[hidden]{display:none!important}dialog{width:min(500px,calc(100% - 28px));max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);padding:0;border:1px solid var(--line);border-radius:18px;background:var(--paper);color:var(--ink);overflow:auto;box-shadow:0 18px 80px #172a2040}dialog::backdrop{background:#16291f80}body.modal-open{overflow:hidden}.modalbody{padding:23px}.modalhead{display:flex;align-items:center;justify-content:space-between;gap:10px}.verdict{font-weight:800;font-size:13px;color:var(--green);letter-spacing:.06em}.verdict.bad{color:var(--red)}.close{padding:0 12px;font-size:22px;line-height:1;min-height:44px}.roast{font-size:clamp(21px,4vw,26px);font-weight:750;line-height:1.5;margin:14px 0 20px;overflow-wrap:anywhere}.reveal{width:100%;text-align:left;font-size:14px}.solution{background:var(--soft);border-left:3px solid #74967c;padding:13px 14px;margin-top:10px;border-radius:0 9px 9px 0;font-size:14px}.solution strong{color:var(--green)}.modalfoot{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}.modalfoot button{padding:11px 8px}.modalhint{font-size:12px;color:var(--muted);margin-top:13px}.report{background:#fffefa;border:1px solid #d0d9ca;padding:clamp(17px,4vw,34px);border-radius:15px;position:relative}.report-inner{border:1px solid #dce2d5;padding:clamp(15px,3.5vw,26px);position:relative}.report-kicker{text-align:center;letter-spacing:.13em;font-size:10px;font-weight:800;color:var(--green)}.report h2{text-align:center;margin:8px 0 5px;font-size:clamp(23px,5vw,32px)}.report-meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 10px;font-size:11px;color:var(--muted);border-bottom:2px solid var(--green);padding:9px 0 13px;margin-bottom:18px}.grade-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}.score{color:var(--green);font-weight:850;font-size:clamp(46px,10vw,68px);letter-spacing:-.06em;line-height:1.1;font-variant-numeric:tabular-nums}.score small{font-size:17px;letter-spacing:0;color:var(--muted);font-weight:600}.stamp{display:grid;place-items:center;width:83px;height:83px;flex:0 0 83px;border:3px double #b55043;border-radius:50%;color:#a74738;transform:rotate(-12deg);font-weight:800;font-size:14px;text-align:center;line-height:1.3;letter-spacing:.08em}.stamp span{font-size:10px;font-weight:600;letter-spacing:0;display:block}.award{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0 18px;text-align:center}.award-label{font-size:12px;color:var(--muted);letter-spacing:.12em}.award-title{font-size:clamp(25px,6vw,38px);color:var(--green);font-weight:850;line-height:1.25;margin:7px 0;overflow-wrap:anywhere}.award-en{font-size:12px;color:var(--muted);letter-spacing:.05em}.report-table{width:100%;border-collapse:collapse;font-size:14px;margin:16px 0}.report-table th,.report-table td{text-align:left;border-bottom:1px solid #e5e9df;padding:9px 4px;vertical-align:top}.report-table th{font-size:12px;color:var(--muted);font-weight:600}.report-table td:first-child{width:42%;white-space:nowrap}.right{color:var(--green);font-weight:650}.wrong{color:var(--red)}.comment{background:#f3f5ee;padding:15px;border-radius:8px;font-size:15px}.comment p{white-space:pre-line}.sign{text-align:right;color:var(--green);font-weight:750;font-size:13px}.badges{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}.badge{font-size:12px;background:#f2eee1;color:#775e2b;border:1px solid #e4d8bd;border-radius:5px;padding:5px 8px}.disclaimer{font-size:11px;color:var(--muted);margin-top:16px;text-align:center}.report-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:16px}.report-actions button{min-width:0}.review{margin-top:16px}.review>summary{cursor:pointer;min-height:44px;padding:9px 0;font-weight:650;color:var(--green)}.reviewitem{padding:12px 0;border-top:1px solid var(--line);font-size:14px}.reviewitem p{overflow-wrap:anywhere}.reviewitem summary{cursor:pointer;min-height:44px;padding:8px 0;color:var(--green)}.statusmsg{min-height:21px;font-size:13px;color:var(--green);text-align:center;margin:7px 0}.skipnote{font-size:12px;color:var(--muted)}@media(max-width:480px){main{padding:19px 12px max(24px,env(safe-area-inset-bottom))}header{margin-bottom:18px}.brand{font-size:10px;letter-spacing:.07em}.edition{display:none}.panel{border-radius:15px;padding:18px}.spec{padding:10px 5px}.spec b{font-size:17px}.modalbody{padding:18px}.report{padding:11px}.report-inner{padding:14px}.report-table{font-size:13px}.report-table td:first-child{width:40%}.stamp{width:66px;height:66px;flex-basis:66px;font-size:12px}.stamp span{font-size:9px}.arrowset{gap:12px}.arrowset svg{width:25px;height:25px}.opt{padding:11px 12px}.comment{padding:12px}}@media(max-width:340px){.arrowset{gap:8px}.arrowset svg{width:23px;height:23px}.report-actions{grid-template-columns:1fr}.report-table td:first-child{white-space:normal}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}@media print{body{background:#fff}main{padding:0;max-width:none}header,.page-title,.intro,.foot,.report-actions,.review,.statusmsg{display:none!important}.report{border:none;box-shadow:none;padding:0}.report-inner{break-inside:avoid}.stamp,.comment,.award,.badge{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+:root{--ink:#252c29;--muted:#647269;--line:#dce3d8;--paper:#fffefa;--green:#285d49;--bg:#f4f5ee;--red:#a74738;--soft:#edf3e9}*{box-sizing:border-box}html{color-scheme:light}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65;-webkit-tap-highlight-color:transparent}main{max-width:780px;margin:auto;padding:30px 22px max(40px,env(safe-area-inset-bottom))}header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:25px}.brand{font-size:12px;font-weight:800;letter-spacing:.10em;color:var(--green)}.edition{font-size:11px;color:var(--muted);letter-spacing:.08em}.page-title{font-size:clamp(28px,5vw,40px);line-height:1.2;letter-spacing:-.035em;margin:0 0 8px}p{margin:8px 0}.muted,.hint{color:var(--muted)}.hint{font-size:13px}.intro{margin-bottom:22px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,4vw,34px);box-shadow:0 8px 28px #263b250b}.eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:.12em}h2{font-size:clamp(23px,4vw,30px);line-height:1.3;margin:10px 0 13px}h3{margin:0;font-size:17px}button{font:inherit;cursor:pointer;min-height:44px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:10px;padding:10px 15px;touch-action:manipulation}button:focus-visible,summary:focus-visible{outline:3px solid #759c80;outline-offset:3px}button:disabled{opacity:.45;cursor:default}.primary{background:var(--green);color:#fff;border-color:var(--green);font-weight:700}.primary:hover:not(:disabled){background:#194b38}.plain{background:transparent}.small{font-size:13px;padding:8px 12px}button:hover:not(.primary):not(:disabled){border-color:#819e89;background:#f2f6ef}.start{width:100%;margin-top:22px;min-height:52px}.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:23px 0 18px}.spec{background:#f5f7f1;border:1px solid #e6ebe1;padding:13px 9px;border-radius:10px;text-align:center}.spec b{display:block;color:var(--green);font-size:19px;line-height:1.3}.spec span{font-size:12px;color:var(--muted)}.rulebox{font-size:14px;border-top:1px solid var(--line);padding-top:15px}.toolbar,.nav{display:flex;justify-content:space-between;align-items:center;gap:10px}.toolbar{font-size:13px;color:var(--muted)}.toolbar strong{color:var(--green)}.bar{height:6px;background:#e1e7dd;border-radius:9px;overflow:hidden;margin:10px 0 16px}.bar div{height:100%;background:#4c8669;transition:width .2s}.numbers{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:0 0 18px}.numbers button{min-height:44px;padding:6px;font-size:14px}.numbers .current{outline:2px solid var(--green);outline-offset:1px}.numbers .answered{background:#dfebe0;color:var(--green)}.questionhead{display:flex;justify-content:space-between;align-items:center;gap:10px}.qid{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}.stem{font-size:clamp(19px,3vw,23px);font-weight:650;line-height:1.55;white-space:pre-line;margin:16px 0 22px;overflow-wrap:anywhere}.opts{display:grid;gap:10px}.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;min-height:58px;padding:13px 14px;background:white}.letter{display:grid;place-items:center;flex:0 0 32px;height:32px;border:1px solid var(--line);border-radius:7px;font-weight:700;color:var(--muted)}.opt.selected{border-color:var(--green);background:#e9f1e7}.opt.selected .letter{color:white;background:var(--green);border-color:var(--green)}.opttext{min-width:0;overflow-wrap:anywhere}.arrowset{display:flex;align-items:center;gap:clamp(9px,3vw,18px)}.arrowset svg{width:28px;height:28px;display:block;flex:none}.nav{margin:18px 0}.nav button{flex:1}.foot{font-size:12px;color:var(--muted);margin-top:22px;text-align:center}.top-reset{min-height:40px}.hidden,[hidden]{display:none!important}dialog{width:min(500px,calc(100% - 28px));max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);padding:0;border:1px solid var(--line);border-radius:18px;background:var(--paper);color:var(--ink);overflow:auto;box-shadow:0 18px 80px #172a2040}dialog::backdrop{background:#16291f80}body.modal-open{overflow:hidden}.modalbody{padding:23px}.modalhead{display:flex;align-items:center;justify-content:space-between;gap:10px}.verdict{font-weight:800;font-size:13px;color:var(--green);letter-spacing:.06em}.verdict.bad{color:var(--red)}.close{padding:0 12px;font-size:22px;line-height:1;min-height:44px}.roast{font-size:clamp(21px,4vw,26px);font-weight:750;line-height:1.5;margin:14px 0 20px;overflow-wrap:anywhere}.reveal{width:100%;text-align:left;font-size:14px}.solution{background:var(--soft);border-left:3px solid #74967c;padding:13px 14px;margin-top:10px;border-radius:0 9px 9px 0;font-size:14px}.solution strong{color:var(--green)}.modalfoot{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}.modalfoot button{padding:11px 8px}.modalhint{font-size:12px;color:var(--muted);margin-top:13px}.report{background:#fffefa;border:1px solid #d0d9ca;padding:clamp(17px,4vw,34px);border-radius:15px;position:relative}.report-inner{border:1px solid #dce2d5;padding:clamp(15px,3.5vw,26px);position:relative}.report-kicker{text-align:center;letter-spacing:.13em;font-size:10px;font-weight:800;color:var(--green)}.report h2{text-align:center;margin:8px 0 5px;font-size:clamp(23px,5vw,32px)}.report-meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 10px;font-size:11px;color:var(--muted);border-bottom:2px solid var(--green);padding:9px 0 13px;margin-bottom:18px}.grade-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}.score{color:var(--green);font-weight:850;font-size:clamp(46px,10vw,68px);letter-spacing:-.06em;line-height:1.1;font-variant-numeric:tabular-nums}.score small{font-size:17px;letter-spacing:0;color:var(--muted);font-weight:600}.stamp{display:grid;place-items:center;width:83px;height:83px;flex:0 0 83px;border:3px double #b55043;border-radius:50%;color:#a74738;transform:rotate(-12deg);font-weight:800;font-size:14px;text-align:center;line-height:1.3;letter-spacing:.08em}.stamp span{font-size:10px;font-weight:600;letter-spacing:0;display:block}.award{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0 18px;text-align:center}.award-label{font-size:12px;color:var(--muted);letter-spacing:.12em}.award-title{font-size:clamp(25px,6vw,38px);color:var(--green);font-weight:850;line-height:1.25;margin:7px 0;overflow-wrap:anywhere}.award-en{font-size:12px;color:var(--muted);letter-spacing:.05em}.report-table{width:100%;border-collapse:collapse;font-size:14px;margin:16px 0}.report-table th,.report-table td{text-align:left;border-bottom:1px solid #e5e9df;padding:9px 4px;vertical-align:top}.report-table th{font-size:12px;color:var(--muted);font-weight:600}.report-table td:first-child{width:42%;white-space:nowrap}.right{color:var(--green);font-weight:650}.wrong{color:var(--red)}.comment{background:#f3f5ee;padding:15px;border-radius:8px;font-size:15px}.comment p{white-space:pre-line}.sign{text-align:right;color:var(--green);font-weight:750;font-size:13px}.badges{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}.badge{font-size:12px;background:#f2eee1;color:#775e2b;border:1px solid #e4d8bd;border-radius:5px;padding:5px 8px}.disclaimer{font-size:11px;color:var(--muted);margin-top:16px;text-align:center}.report-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:16px}.report-actions button{min-width:0}.review{margin-top:16px}.review>summary{cursor:pointer;min-height:44px;padding:9px 0;font-weight:650;color:var(--green)}.reviewitem{padding:12px 0;border-top:1px solid var(--line);font-size:14px}.reviewitem p{overflow-wrap:anywhere}.reviewitem summary{cursor:pointer;min-height:44px;padding:8px 0;color:var(--green)}.statusmsg{min-height:21px;font-size:13px;color:var(--green);text-align:center;margin:7px 0}.skipnote{font-size:12px;color:var(--muted)}@media(max-width:480px){main{padding:19px 12px max(24px,env(safe-area-inset-bottom))}header{margin-bottom:18px}.brand{font-size:10px;letter-spacing:.07em}.edition{display:none}.panel{border-radius:15px;padding:18px}.spec{padding:10px 5px}.spec b{font-size:17px}.modalbody{padding:18px}.report{padding:11px}.report-inner{padding:14px}.report-table{font-size:13px}.report-table td:first-child{width:40%}.stamp{width:66px;height:66px;flex-basis:66px;font-size:12px}.stamp span{font-size:9px}.arrowset{gap:12px}.arrowset svg{width:25px;height:25px}.opt{padding:11px 12px}.comment{padding:12px}}@media(max-width:340px){.arrowset{gap:8px}.arrowset svg{width:23px;height:23px}.report-actions{grid-template-columns:1fr}.report-table td:first-child{white-space:normal}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}@media print{body{background:#fff}main{padding:0;max-width:none}header,.page-title,.intro,.foot,.report-actions,.review,.statusmsg{display:none!important}.report{border:none;box-shadow:none;padding:0}.report-inner{break-inside:avoid}.stamp,.comment,.award,.badge{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 
 /* Minimal challenge cover; the exam and report retain the original layout. */
 .hero{position:relative;isolation:isolate;overflow:hidden;background:#163e31;color:#fffdf3;border:0;border-radius:24px;padding:clamp(25px,6vw,54px);min-height:370px;display:flex;align-items:flex-end;box-shadow:0 14px 35px #19392a20}
@@ -10,196 +10,684 @@
 .hero-art span{font-size:.65em;vertical-align:top;color:#f6ce64}
 .hero-content{width:100%;position:relative}.challenge-tag{display:inline-block;font-weight:800;font-size:12px;letter-spacing:.12em;color:#f4d879;border:1px solid #e6cf7280;border-radius:6px;padding:4px 10px;margin-bottom:19px}.hero h1{font-size:clamp(35px,7.4vw,62px);line-height:1.2;letter-spacing:-.055em;margin:0 0 15px;font-weight:900}.hero-em{color:#f5d16f;white-space:nowrap}.hero p{font-size:clamp(16px,3.3vw,20px);color:#d5e6d5;margin:0 0 24px}.hero .start{max-width:380px;background:#f5d16f;border-color:#f5d16f;color:#203829;display:flex;align-items:center;justify-content:space-between;font-size:18px;font-weight:850;margin-top:0;padding:14px 19px;min-height:58px;box-shadow:0 4px 0 #b5903f}.hero .start:hover:not(:disabled){background:#ffe298}.hero .start span{font-size:24px;line-height:1}.hero .start:active{transform:translateY(2px);box-shadow:0 2px 0 #b5903f}
 @media(max-width:480px){.hero{min-height:370px;padding:26px 22px;border-radius:19px}.hero-art{right:0;top:-15px}.hero h1{font-size:clamp(31px,9vw,44px)}.hero .start{max-width:none}.hero p{margin-bottom:23px}}@media(max-width:340px){.hero{padding:23px 18px;min-height:340px}.hero h1{font-size:30px}}
+
+@media(max-width:480px){.numbers{gap:5px}.numbers button{font-size:12px;padding:6px 1px;min-width:0}}
 </style></head><body><main>
 <header><div><div class="brand">BRAIN PLAYGROUND / 脑洞游乐场</div></div><button id="exit" class="small plain top-reset" hidden>退出测试</button></header>
-<section id="welcome" class="panel hero"><div class="hero-art" aria-hidden="true">05<span>?</span></div><div class="hero-content"><div class="challenge-tag">5 题挑战</div><h1>就5道题，<br>你敢保证<span class="hero-em">全对？</span></h1><p>看着都挺简单。做完再说。</p><button id="start" class="primary start">不服来战 <span aria-hidden="true">→</span></button></div></section>
-<section id="test" hidden><div class="toolbar"><strong id="status"></strong><span id="progressText"></span></div><div class="bar" role="progressbar" aria-label="作答进度" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0"><div id="progress" style="width:0%"></div></div><nav class="numbers" id="numbers" aria-label="题号"></nav><section class="panel" id="question"></section><div class="nav"><button id="prev">← 上一题</button><button id="next" class="primary">下一题 →</button></div><p class="skipnote" id="navnote"></p></section>
-<section id="report" hidden><article class="report" id="reportCard"><div class="report-inner"><div class="report-kicker">BRAIN PLAYGROUND · OFFICIAL-LOOKING REPORT</div><h2>文字脑洞成绩单</h2><div class="report-meta"><span id="serial"></span><span id="date"></span></div><div class="grade-row"><div><div class="award-label">本次测试成绩</div><div class="score" id="score"></div><div class="hint" id="scoreNote"></div></div><div class="stamp" aria-label="趣味认证印章"><div>趣味认证<span>阅卷完毕</span></div></div></div><div class="award"><div class="award-label">系统认证称号</div><div class="award-title" id="award"></div><div class="award-en" id="awardEn"></div></div><table class="report-table"><thead><tr><th scope="col">测试项目</th><th scope="col">首次作答评定</th></tr></thead><tbody id="ratings"></tbody></table><div class="comment"><h3>阅卷老师评语</h3><p id="comment"></p></div><div id="badgesArea" hidden><div class="award-label" style="margin-top:15px">附加成就</div><div class="badges" id="badges"></div></div><div class="disclaimer">纯属娱乐 · 称号不代表实际能力、智力或公考水平</div></div></article><div class="report-actions"><button id="copy">复制成绩单</button><button id="print">打印 / 保存 PDF</button><button id="restart" class="primary" style="grid-column:1/-1">再测一次 →</button></div><p class="statusmsg" id="copyStatus" role="status"></p><details class="panel review"><summary>查看答题记录与参考答案</summary><div id="reviewItems"></div></details></section>
+<section id="welcome" class="panel hero"><div class="hero-art" aria-hidden="true">07<span>?</span></div><div class="hero-content"><div class="challenge-tag">7 题挑战</div><h1>就7道题，<br>你敢保证<span class="hero-em">全对？</span></h1><p>看着都挺简单。做完再说。</p><button id="start" class="primary start">不服来战 <span aria-hidden="true">→</span></button></div></section>
+<section id="test" hidden><div class="toolbar"><strong id="status"></strong><span id="progressText"></span></div><div class="bar" role="progressbar" aria-label="作答进度" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0"><div id="progress" style="width:0%"></div></div><nav class="numbers" id="numbers" aria-label="题号"></nav><section class="panel" id="question"></section><div class="nav"><button id="prev">← 上一题</button><button id="next" class="primary">下一题 →</button></div><p class="skipnote" id="navnote"></p></section>
+<section id="report" hidden><article class="report" id="reportCard"><div class="report-inner"><div class="report-kicker">BRAIN PLAYGROUND · OFFICIAL-LOOKING REPORT</div><h2>趣味行测成绩单</h2><div class="report-meta"><span id="serial"></span><span id="date"></span></div><div class="grade-row"><div><div class="award-label">本次测试成绩</div><div class="score" id="score"></div><div class="hint" id="scoreNote"></div></div><div class="stamp" aria-label="趣味认证印章"><div>趣味认证<span>阅卷完毕</span></div></div></div><div class="award"><div class="award-label">系统认证称号</div><div class="award-title" id="award"></div><div class="award-en" id="awardEn"></div></div><table class="report-table"><thead><tr><th scope="col">测试项目</th><th scope="col">首次作答评定</th></tr></thead><tbody id="ratings"></tbody></table><div class="comment"><h3>阅卷老师评语</h3><p id="comment"></p></div><div id="badgesArea" hidden><div class="award-label" style="margin-top:15px">附加成就</div><div class="badges" id="badges"></div></div><div class="disclaimer">纯属娱乐 · 称号不代表实际能力、智力或公考水平</div></div></article><div class="report-actions"><button id="copy">复制成绩单</button><button id="print">打印 / 保存 PDF</button><button id="restart" class="primary" style="grid-column:1/-1">再测一次 →</button></div><p class="statusmsg" id="copyStatus" role="status"></p><details class="panel review"><summary>查看答题记录与参考答案</summary><div id="reviewItems"></div></details></section>
 </main>
 <dialog id="modal" aria-labelledby="roast"><div class="modalbody"><div class="modalhead"><span class="verdict" id="verdict"></span><button class="close" id="close" aria-label="关闭点评">×</button></div><div class="roast" id="roast"></div><button id="reveal" class="reveal" hidden aria-expanded="false" aria-controls="solution">查看参考答案与解析 ▾</button><div id="solution" class="solution" hidden><strong id="correct"></strong><p id="why"></p><p class="hint" id="source"></p></div><div class="modalfoot"><button id="retry">← 返回重选</button><button id="continue" class="primary">下一题 →</button></div></div></dialog>
 <script>
 'use strict';
 const letters='ABCD';
 const questions=[
-{cat:'同音类比',stem:'枇杷：琵琶\n以下哪组词语的关系与题干最相似？',opts:['融化：熔化','制服（动词）：制伏','攻击：功绩','沉静：沉寂'],ans:2,why:'枇杷与琵琶读音相同，含义完全不同。攻击与功绩读音相近（声调不同），含义也不同；其余三组词语的含义都较为接近。按语义关系，C 最相似。',source:'来源：用户提供的示例，补充词性限定。',roasts:['一盘水果，一件乐器，你愣是给它们融到一起了。','枇杷制服了琵琶？好一个水果界的武打片。','不错，没被字面意思忽悠。没关系就是没关系，非得给人家介绍对象干什么？','沉静，沉寂，沉默。挺好，现在轮到我沉默了。'],pass:'拒绝强行建立联系',fail:'跨界联想过于积极'},
+{cat:'语言辨析',stem:'枇杷：琵琶\n以下哪组词语的关系与题干最相似？',opts:['融化：熔化','制服（动词）：制伏','攻击：功绩','沉静：沉寂'],ans:2,why:'枇杷与琵琶读音相同，含义完全不同。攻击与功绩读音相近（声调不同），含义也不同；其余三组词语的含义都较为接近。按语义关系，C 最相似。',source:'来源：用户提供的示例，补充词性限定。',roasts:['一盘水果，一件乐器，你愣是给它们融到一起了。','枇杷制服了琵琶？好一个水果界的武打片。','不错，没被字面意思忽悠。没关系就是没关系，非得给人家介绍对象干什么？','沉静，沉寂，沉默。挺好，现在轮到我沉默了。'],pass:'拒绝强行建立联系',fail:'跨界联想过于积极'},
+{cat:'数量关系',stem:'两件商品均卖120元，一件赚20%，另一件亏20%。总体盈亏如何？',opts:['不赚不亏','赚10元','亏20元','亏10元'],ans:3,why:'盈利率、亏损率均以成本为基数。两件商品成本分别为120÷1.2＝100元和120÷0.8＝150元。总收入240元，总成本250元，亏10元。',source:'来源：经典盈亏问题改编。',roasts:['正20%，负20%，直接抵消。好一个朴素的商业奇才，老板看了连夜收回财务权限。','居然还能赚钱？这份财务报表连老板看了都不好意思签字。','亏钱的方向找对了，但怎么还主动多亏十块？嫌老板不够惨？','可以啊，百分比后面还有个分母这件事，居然被你发现了。财务部保住了。'],pass:'财务系统运行正常',fail:'账目暂不予审批'},
+{cat:'物理推理',stem:'把漂浮小船上的石头扔进湖里，石头沉底。水面恢复平静后，湖面会怎样？',opts:['下降','上升','不变','取决于石头大小'],ans:0,why:'石头在船上时，新增排水体积等于石头重量除以水的重度；沉底时只排开自身的体积。石头密度比水大，后者更小，所以水面下降。假设湖水无流失、船仍漂浮且石头完全浸没。',source:'来源：经典浮力反直觉问题改编。',roasts:['好家伙，阿基米德本人来了。失敬失敬，您先坐。','石头扔进水里，水就涨。生活经验很丰富，就是把船忘得挺彻底。','石头换了个地方，万事万物保持不变。物理学界就需要这种追求和平的答案。','开始研究石头尺寸了是吧？要不要再给它做个CT？'],pass:'遵守地球物理规律',fail:'浮力理论有待协调'},
+{cat:'视觉推理',stem:'以下哪组箭头整体旋转180°后，与原图完全相同？',opts:['↑ → ↓ ←','↑ ↓ ← →','↑ ← → ↓','↑ ← ↓ →'],art:true,ans:2,why:'整体转180°时，四个箭头的排列顺序会反过来，每个箭头的方向也会反转。C从右往左读并反转方向后仍为 ↑ ← → ↓，其他三组均不同。',source:'来源：原创视觉推理题。',roasts:['旋转了，但没完全旋转。箭头是不是有自己的工作安排？','四个方向都认识，组合在一起就开始各走各的。','眼睛和脑子终于达成战略合作。不错，继续保持。','建议转的是图，不是人生方向。实在不行，把手机倒过来。'],pass:'视觉部门验收通过',fail:'旋转方案退回修改'},
 {"cat": "非常规用途", "stem": "雨伞：遮阳\n以下哪组关系最相似？", "opts": ["台灯：照明", "硬币：开瓶", "菜刀：切菜", "冰箱：保鲜"], "ans": 1, "why": "雨伞遮阳，硬币开瓶，都是物品在干副业。其他三个选项都在老老实实上班。", "source": "来源：用户提供的题目。", "roasts": ["台灯不照明，难道负责氛围组年终汇报？你把说明书念得挺熟。", "可以，说明书没框住你的思路。硬币也算是跨行就业成功了。", "菜刀切菜，这份工作履历属实毫无惊喜。你再看看题目想考什么。", "冰箱听了都点头：对，这是我的本职工作。问题是，谁让你面试冰箱了？"], "fail": "说明书依赖程度偏高", "pass": "物品副业开发成功"},
 {"cat": "汉字结构", "stem": "蜘蛛：葡萄\n以下哪组关系最相似？", "opts": ["玻璃：蝴蝶", "书本：桌椅", "日月：山河", "花草：树木"], "ans": 0, "why": "关键并非词义，而是字形：“蜘蛛”的两个字都有虫字旁，“葡萄”的两个字都有草字头；“玻璃”两字都有玉字旁（王字旁的字形），“蝴蝶”两字都有虫字旁。其他选项不能同时满足两组词语内部各自共享偏旁的条件。", "source": "来源：用户提供的题目。", "roasts": ["有点东西。蜘蛛和葡萄都没来得及表演，你已经把汉字拆开查户口了。", "书本配桌椅，你是在选答案，还是给自习室采购？题目没让你装修。", "从蜘蛛一路想到日月山河，格局一下就打开了。可惜答案不讲究意境。", "看到葡萄就开始逛植物园了是吧？蜘蛛还在题干里等你呢。"], "fail": "词义联想抢占观察岗位", "pass": "偏旁部首一眼识破"},
-{"cat": "词义辨析", "stem": "找出以下词语与其含义不一致的一项。", "opts": ["踢皮球：推诿责任", "挖墙脚：稳固根基", "打折扣：减价促销", "敲边鼓：协助造势"], "ans": 1, "why": "“挖墙脚”比喻从根基上破坏、削弱他人，或挖走他人的人才，与“稳固根基”意思不符。A、D的比喻义匹配；C取“打折扣”的价格义，与折价销售相符。", "source": "来源：用户提供的题目，明确寻找词语与含义不一致的一项。", "roasts": ["踢皮球确实能推责任。你倒好，把一道本来挺清楚的题也踢出去了。", "漂亮，知道挖墙脚不是基建项目。施工队看完都放心了。", "打折扣和减价都被你判为不一致。商场促销部正在连夜修改词典。", "敲边鼓是在帮别人说话，这个搭配好端端的，你上来就是一锤。"], "fail": "语义施工方向待复核", "pass": "语义验收一次通过"},
-{"cat": "一字多义", "stem": "白纸：白跑\n以下哪组词语的关系最相似？", "opts": ["红旗：红花", "木桌：木椅", "高楼：高塔", "花盆：花钱"], "ans": 3, "why": "“白纸”的“白”表示颜色，“白跑”的“白”表示徒劳。同一个字在两个词里表达不同意思。D项“花盆”的“花”与植物有关，“花钱”的“花”表示用掉、支出；其余选项的共同首字在两词中意思基本相同。", "source": "来源：本轮原创。", "roasts": ["红旗红花配得倒挺喜庆。题目让你辨词义，你顺手办了个庆典。", "木桌木椅，家具搭配完全没毛病。就是试卷不负责送货上门。", "高楼高塔一起往上长，气势有了。你是不是只顾着看高度，没顾上看字？", "不错，同一个字换个岗位，你照样认识。字典今天算是遇上熟人了。"], "fail": "默认一字只有一个剧本", "pass": "同字异义切换自如"}];
+{"cat": "词义辨析", "stem": "找出以下词语与其含义不一致的一项。", "opts": ["踢皮球：推诿责任", "挖墙脚：稳固根基", "打折扣：减价促销", "敲边鼓：协助造势"], "ans": 1, "why": "“挖墙脚”比喻从根基上破坏、削弱他人，或挖走他人的人才，与“稳固根基”意思不符。A、D的比喻义匹配；C取“打折扣”的价格义，与折价销售相符。", "source": "来源：用户提供的题目，明确寻找词语与含义不一致的一项。", "roasts": ["踢皮球确实能推责任。你倒好，把一道本来挺清楚的题也踢出去了。", "漂亮，知道挖墙脚不是基建项目。施工队看完都放心了。", "打折扣和减价都被你判为不一致。商场促销部正在连夜修改词典。", "敲边鼓是在帮别人说话，这个搭配好端端的，你上来就是一锤。"], "fail": "语义施工方向待复核", "pass": "语义验收一次通过"}];
+const TOTAL=questions.length;
+const points=n=>Math.round(100*n/TOTAL);
+// One result for every first-answer pattern.
 const awards={
   "0": [
     "参考答案绝缘体",
-    "Answer Repellent",
-    "五道题，成功绕开五个正确答案。命题组建议研究一下你的避险路线，实在过于精准。"
+    "Zero-point Pioneer",
+    "七道题，成功绕开七个正确答案。阅卷组建议研究一下你的避险路线，实在过于精准。"
   ],
   "1": [
     "人间清醒，其他待定",
     "Selective Realist",
-    "枇杷和琵琶没关系，你看得很清楚。剩下四道题，你和正确答案也保持了同样的距离。"
+    "唯一看透的是枇杷和琵琶没有关系。至于剩下六道题，你和正确答案也保持了同样的距离。"
   ],
   "2": [
-    "民间副业发明家",
-    "Side Hustle Inventor",
-    "五道题只答对了物品副业那道。看来硬币能不能开瓶，比汉字怎么回事更值得你的关注。"
-  ],
-  "4": [
-    "行走的新华字典（偏旁版）",
-    "Radical Specialist",
-    "一眼拆穿蜘蛛葡萄，其他四题却没办成。建议先开放偏旁部首功能，完整版本后续更新。"
-  ],
-  "8": [
-    "成语工程监理",
-    "Idiom Inspector",
-    "唯一通过的是挖墙脚验收。四个部门暂未通过考核，但至少没人敢把挖墙脚当基建。"
-  ],
-  "16": [
-    "汉字兼职经纪人",
-    "Word Talent Agent",
-    "只识破了一个字的两份工作。剩下四题的正确答案，暂时还没签进你的经纪公司。"
+    "人形Excel",
+    "Certified Human Spreadsheet",
+    "七道题，唯独涉及钱的那道答对了。你这款系统是不是只装了财务软件？建议遇事先建个表。"
   ],
   "3": [
-    "不务正业关系破译员",
-    "Unorthodox Analyst",
-    "水果和乐器没被硬凑，硬币也找到了副业。至于汉字内部和词义，今天先不营业。"
+    "语文与财务双料专员",
+    "Double-specialty Certificate",
+    "枇杷和琵琶的关系没被你乱牵线；两件商品的账算明白了。其他五个项目统一归为暂未开通功能，请勿催促。"
+  ],
+  "4": [
+    "野生阿基米德",
+    "Unofficial Archimedes",
+    "其他六道题纷纷拒收，唯独湖里的那块石头愿意给你签字。建议优先安排涉水业务。"
   ],
   "5": [
-    "字面关系考古队",
-    "Character Archaeologist",
-    "两个生僻组合都看出了门道。工具用途、惯用语和一字多义已移交其他发掘小组。"
+    "水上语言学家",
+    "Double-specialty Certificate",
+    "枇杷和琵琶的关系没被你乱牵线；船和石头的水位没难倒你。其他五个项目统一归为暂未开通功能，请勿催促。"
   ],
   "6": [
-    "工具箱里的字典",
-    "Toolbox Lexicographer",
-    "硬币的副业懂了，蜘蛛的偏旁也懂了。这套知识组合，工具间和语文办公室都在争取。"
+    "理工科遗珠",
+    "Double-specialty Certificate",
+    "两件商品的账算明白了；船和石头的水位没难倒你。其他五个项目统一归为暂未开通功能，请勿催促。"
   ],
   "7": [
-    "非典型题库破案组",
-    "Unorthodox Detective",
-    "同音陷阱、物品副业、偏旁暗号全部识破。最后两题表示：正经看词义的时候，到我们主场了。"
+    "同音·算账·浮力三科特派员",
+    "Three-subject Specialist",
+    "枇杷和琵琶的关系没被你乱牵线；两件商品的账算明白了；船和石头的水位没难倒你。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "8": [
+    "肉眼显微镜",
+    "Human Microscope",
+    "视觉部门率先通过考核，剩下六个部门集体申请延期。至少箭头还听你的。"
   ],
   "9": [
-    "关系鉴定兼施工监理",
-    "Relation Inspector",
-    "既拒绝枇杷琵琶乱配对，又及时叫停挖墙脚工程。其余业务因人员不足暂停受理。"
+    "字面与画面审查官",
+    "Double-specialty Certificate",
+    "枇杷和琵琶的关系没被你乱牵线；四个箭头没把你转晕。其他五个项目统一归为暂未开通功能，请勿催促。"
   ],
   "10": [
-    "跨界用途审计员",
-    "Usage Auditor",
-    "硬币开瓶和挖墙脚都审得明白。字形、字音和多义业务请改日预约。"
+    "表格排版双料冠军",
+    "Double-specialty Certificate",
+    "两件商品的账算明白了；四个箭头没把你转晕。其他五个项目统一归为暂未开通功能，请勿催促。"
   ],
   "11": [
-    "民间语义工程队",
-    "Semantic Engineer",
-    "会看关系，会开发用途，也没被挖墙脚骗到。偏旁和一字多义暂不在本轮施工范围。"
+    "同音·算账·旋转三科特派员",
+    "Three-subject Specialist",
+    "枇杷和琵琶的关系没被你乱牵线；两件商品的账算明白了；四个箭头没把你转晕。三项营业正常，另四项暂未取得正确答案的营业执照。"
   ],
   "12": [
-    "文字结构验收员",
-    "Character Inspector",
-    "偏旁与词义均通过验收。其余三项虽然有想法，但本次未能提供合格文件。"
+    "物理系视觉特派员",
+    "Double-specialty Certificate",
+    "船和石头的水位没难倒你；四个箭头没把你转晕。其他五个项目统一归为暂未开通功能，请勿催促。"
   ],
   "13": [
-    "语文课代表·限量版",
-    "Limited Edition Monitor",
-    "字音、偏旁、惯用语都审得不错。唯独工具副业和一字多义，课代表决定暂缓讲解。"
+    "同音·浮力·旋转三科特派员",
+    "Three-subject Specialist",
+    "枇杷和琵琶的关系没被你乱牵线；船和石头的水位没难倒你；四个箭头没把你转晕。三项营业正常，另四项暂未取得正确答案的营业执照。"
   ],
   "14": [
-    "跨界拆字施工队",
-    "Cross-domain Builder",
-    "会找另类用途，会拆字，还会验成语。至于两个词为什么没关系、一个字为什么有两种意思，尚待专案研究。"
+    "人形工业机器人",
+    "Three-subject Specialist",
+    "两件商品的账算明白了；船和石头的水位没难倒你；四个箭头没把你转晕。三项营业正常，另四项暂未取得正确答案的营业执照。"
   ],
   "15": [
-    "字典全能选手·多义补丁待安装",
-    "Lexicon Patch Pending",
-    "前四题全过，最后却被一个字的两份工作拦住了。更新补丁之后再来挑战。"
+    "副业·偏旁·词义补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的硬币的副业申请、蜘蛛葡萄的偏旁暗号、挖墙脚的施工方案还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "16": [
+    "民间副业发明家",
+    "Side Hustle Inventor",
+    "七道题就硬币的副业研究通过了。万物都有第二职业，正确答案也只有这一份兼职。"
   ],
   "17": [
-    "字音字义双料侦探",
-    "Word Detective",
-    "同音不同义和同字不同义都被识破。工具、字形、惯用语三组线索暂未归案。"
+    "不务正业关系破译员",
+    "Double-specialty Certificate",
+    "枇杷和琵琶的关系没被你乱牵线；雨伞和硬币的副业被你看穿。其他五个项目统一归为暂未开通功能，请勿催促。"
   ],
   "18": [
-    "跨界就业指导中心",
-    "Career Adviser",
-    "硬币能开瓶，“花”也能花钱。你是来做题的，还是来替工具和汉字找副业的？"
+    "副业精算师",
+    "Double-specialty Certificate",
+    "两件商品的账算明白了；雨伞和硬币的副业被你看穿。其他五个项目统一归为暂未开通功能，请勿催促。"
   ],
   "19": [
-    "日常语言跨界专家",
-    "Everyday Linguist",
-    "词义、用途、一字多义三项出色。偏旁和成语两关，建议少一点自由发挥。"
+    "同音·算账·副业三科特派员",
+    "Three-subject Specialist",
+    "枇杷和琵琶的关系没被你乱牵线；两件商品的账算明白了；雨伞和硬币的副业被你看穿。三项营业正常，另四项暂未取得正确答案的营业执照。"
   ],
   "20": [
-    "汉字人事部主管",
-    "Character HR",
-    "偏旁认亲、一个字兼职，你都管得明白。至于剩下三题，还在试用期。"
+    "水上发明家",
+    "Double-specialty Certificate",
+    "船和石头的水位没难倒你；雨伞和硬币的副业被你看穿。其他五个项目统一归为暂未开通功能，请勿催促。"
   ],
   "21": [
-    "字典里的隐藏关卡玩家",
-    "Lexicon Explorer",
-    "词义关系、字形暗号、同字异义都没难住你。请把对字典的热爱也分一点给雨伞和成语。"
+    "同音·浮力·副业三科特派员",
+    "Three-subject Specialist",
+    "枇杷和琵琶的关系没被你乱牵线；船和石头的水位没难倒你；雨伞和硬币的副业被你看穿。三项营业正常，另四项暂未取得正确答案的营业执照。"
   ],
   "22": [
-    "文字与工具跨界大师",
-    "Cross-domain Specialist",
-    "物品副业、偏旁结构、一字多义联手过关。另两道答案决定保留自己的独立性。"
+    "算账·浮力·副业三科特派员",
+    "Three-subject Specialist",
+    "两件商品的账算明白了；船和石头的水位没难倒你；雨伞和硬币的副业被你看穿。三项营业正常，另四项暂未取得正确答案的营业执照。"
   ],
   "23": [
-    "施工图纸唯一漏审人",
-    "Idiom Review Pending",
-    "四道题都过了，唯独把挖墙脚这项工程批准了。请在开工前补办语义审核。"
+    "旋转·偏旁·词义补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的四个有自己想法的箭头、蜘蛛葡萄的偏旁暗号、挖墙脚的施工方案还在排队等复核。系统基本正常，局部更新即可。"
   ],
   "24": [
-    "严肃语文质检员",
-    "Language Auditor",
-    "成语与一字多义均过关。碰到毫无关系的组合和工具偏门用途时，质检系统暂时拒绝接单。"
+    "旋转工具箱设计师",
+    "Double-specialty Certificate",
+    "四个箭头没把你转晕；雨伞和硬币的副业被你看穿。其他五个项目统一归为暂未开通功能，请勿催促。"
   ],
   "25": [
-    "语义缝隙捕手",
-    "Semantic Detective",
-    "同音、惯用语、一字多义都没放过。偏旁和工具那两道，成功溜出你的审查范围。"
+    "同音·旋转·副业三科特派员",
+    "Three-subject Specialist",
+    "枇杷和琵琶的关系没被你乱牵线；四个箭头没把你转晕；雨伞和硬币的副业被你看穿。三项营业正常，另四项暂未取得正确答案的营业执照。"
   ],
   "26": [
-    "用法开发部部长",
-    "Usage Director",
-    "工具怎么用、成语怎么用、字怎么用，你都安排妥当。可惜枇杷琵琶和蜘蛛葡萄不归用法开发部管。"
+    "算账·旋转·副业三科特派员",
+    "Three-subject Specialist",
+    "两件商品的账算明白了；四个箭头没把你转晕；雨伞和硬币的副业被你看穿。三项营业正常，另四项暂未取得正确答案的营业执照。"
   ],
   "27": [
-    "全能文员·偏旁豁免",
-    "Radical Exemption",
-    "四道题全过，就败在蜘蛛葡萄。汉字部件这一块，建议下次别只看整词。"
+    "浮力·偏旁·词义补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的船上的那块石头、蜘蛛葡萄的偏旁暗号、挖墙脚的施工方案还在排队等复核。系统基本正常，局部更新即可。"
   ],
   "28": [
-    "汉字质检三连冠",
-    "Character QA",
-    "字形、惯用语和一字多义全部验收通过。水果乐器和工具用途暂时列为跨部门疑难事项。"
+    "浮力·旋转·副业三科特派员",
+    "Three-subject Specialist",
+    "船和石头的水位没难倒你；四个箭头没把你转晕；雨伞和硬币的副业被你看穿。三项营业正常，另四项暂未取得正确答案的营业执照。"
   ],
   "29": [
-    "标准用法忠实用户",
-    "Manual Loyalist",
-    "四道题没难住你，雨伞副业却没能通过审核。说明书写什么就做什么，优秀员工无疑。"
+    "算账·偏旁·词义补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的老板的亏损账单、蜘蛛葡萄的偏旁暗号、挖墙脚的施工方案还在排队等复核。系统基本正常，局部更新即可。"
   ],
   "30": [
-    "万物关系研究所所长",
-    "Connection Enthusiast",
-    "其余四关全过，唯独不肯放过枇杷和琵琶。没关系的事都能安排一门亲，业务能力令人敬佩。"
+    "同音·偏旁·词义补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的枇杷琵琶的相亲局、蜘蛛葡萄的偏旁暗号、挖墙脚的施工方案还在排队等复核。系统基本正常，局部更新即可。"
   ],
   "31": [
+    "偏旁·词义双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独蜘蛛葡萄的偏旁暗号和挖墙脚的施工方案没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "32": [
+    "偏旁部首在编人员",
+    "Radical Specialist",
+    "蜘蛛葡萄已经被你拆得明明白白。至于剩下六道题，偏旁部首办公室表示不归他们管。"
+  ],
+  "33": [
+    "字音字形联合侦探",
+    "Double-specialty Certificate",
+    "枇杷和琵琶的关系没被你乱牵线；蜘蛛葡萄的偏旁被你拆明白了。其他五个项目统一归为暂未开通功能，请勿催促。"
+  ],
+  "34": [
+    "字典里的会计",
+    "Double-specialty Certificate",
+    "两件商品的账算明白了；蜘蛛葡萄的偏旁被你拆明白了。其他五个项目统一归为暂未开通功能，请勿催促。"
+  ],
+  "35": [
+    "同音·算账·偏旁三科特派员",
+    "Three-subject Specialist",
+    "枇杷和琵琶的关系没被你乱牵线；两件商品的账算明白了；蜘蛛葡萄的偏旁被你拆明白了。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "36": [
+    "阿基米德的字典",
+    "Double-specialty Certificate",
+    "船和石头的水位没难倒你；蜘蛛葡萄的偏旁被你拆明白了。其他五个项目统一归为暂未开通功能，请勿催促。"
+  ],
+  "37": [
+    "同音·浮力·偏旁三科特派员",
+    "Three-subject Specialist",
+    "枇杷和琵琶的关系没被你乱牵线；船和石头的水位没难倒你；蜘蛛葡萄的偏旁被你拆明白了。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "38": [
+    "算账·浮力·偏旁三科特派员",
+    "Three-subject Specialist",
+    "两件商品的账算明白了；船和石头的水位没难倒你；蜘蛛葡萄的偏旁被你拆明白了。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "39": [
+    "旋转·副业·词义补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的四个有自己想法的箭头、硬币的副业申请、挖墙脚的施工方案还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "40": [
+    "人形识字扫描仪",
+    "Double-specialty Certificate",
+    "四个箭头没把你转晕；蜘蛛葡萄的偏旁被你拆明白了。其他五个项目统一归为暂未开通功能，请勿催促。"
+  ],
+  "41": [
+    "文字视觉鉴定中心",
+    "Three-subject Specialist",
+    "枇杷和琵琶的关系没被你乱牵线；四个箭头没把你转晕；蜘蛛葡萄的偏旁被你拆明白了。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "42": [
+    "算账·旋转·偏旁三科特派员",
+    "Three-subject Specialist",
+    "两件商品的账算明白了；四个箭头没把你转晕；蜘蛛葡萄的偏旁被你拆明白了。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "43": [
+    "浮力·副业·词义补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的船上的那块石头、硬币的副业申请、挖墙脚的施工方案还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "44": [
+    "浮力·旋转·偏旁三科特派员",
+    "Three-subject Specialist",
+    "船和石头的水位没难倒你；四个箭头没把你转晕；蜘蛛葡萄的偏旁被你拆明白了。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "45": [
+    "算账·副业·词义补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的老板的亏损账单、硬币的副业申请、挖墙脚的施工方案还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "46": [
+    "同音·副业·词义补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的枇杷琵琶的相亲局、硬币的副业申请、挖墙脚的施工方案还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "47": [
+    "副业·词义双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独硬币的副业申请和挖墙脚的施工方案没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "48": [
+    "工具箱里的字典",
+    "Double-specialty Certificate",
+    "雨伞和硬币的副业被你看穿；蜘蛛葡萄的偏旁被你拆明白了。其他五个项目统一归为暂未开通功能，请勿催促。"
+  ],
+  "49": [
+    "非典型题库破案组",
+    "Three-subject Specialist",
+    "枇杷和琵琶的关系没被你乱牵线；雨伞和硬币的副业被你看穿；蜘蛛葡萄的偏旁被你拆明白了。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "50": [
+    "算账·副业·偏旁三科特派员",
+    "Three-subject Specialist",
+    "两件商品的账算明白了；雨伞和硬币的副业被你看穿；蜘蛛葡萄的偏旁被你拆明白了。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "51": [
+    "浮力·旋转·词义补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的船上的那块石头、四个有自己想法的箭头、挖墙脚的施工方案还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "52": [
+    "跨界实验室主任",
+    "Three-subject Specialist",
+    "船和石头的水位没难倒你；雨伞和硬币的副业被你看穿；蜘蛛葡萄的偏旁被你拆明白了。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "53": [
+    "算账·旋转·词义补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的老板的亏损账单、四个有自己想法的箭头、挖墙脚的施工方案还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "54": [
+    "同音·旋转·词义补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的枇杷琵琶的相亲局、四个有自己想法的箭头、挖墙脚的施工方案还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "55": [
+    "旋转·词义双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独四个有自己想法的箭头和挖墙脚的施工方案没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "56": [
+    "旋转·副业·偏旁三科特派员",
+    "Three-subject Specialist",
+    "四个箭头没把你转晕；雨伞和硬币的副业被你看穿；蜘蛛葡萄的偏旁被你拆明白了。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "57": [
+    "算账·浮力·词义补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的老板的亏损账单、船上的那块石头、挖墙脚的施工方案还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "58": [
+    "同音·浮力·词义补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的枇杷琵琶的相亲局、船上的那块石头、挖墙脚的施工方案还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "59": [
+    "浮力·词义双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独船上的那块石头和挖墙脚的施工方案没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "60": [
+    "同音·算账·词义补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的枇杷琵琶的相亲局、老板的亏损账单、挖墙脚的施工方案还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "61": [
+    "算账·词义双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独老板的亏损账单和挖墙脚的施工方案没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "62": [
+    "同音·词义双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独枇杷琵琶的相亲局和挖墙脚的施工方案没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "63": [
+    "语义施工许可证待办",
+    "Idiom Review Pending",
+    "六道题都过了，唯独把挖墙脚这项工程审批错了。请在开工前重新审核。"
+  ],
+  "64": [
+    "成语工程监理",
+    "Idiom Inspector",
+    "只通过了挖墙脚这项语义验收。其他业务暂缓开工，至少没人敢把挖墙脚当基建。"
+  ],
+  "65": [
+    "关系鉴定兼施工监理",
+    "Double-specialty Certificate",
+    "枇杷和琵琶的关系没被你乱牵线；挖墙脚的意思没被你理解反。其他五个项目统一归为暂未开通功能，请勿催促。"
+  ],
+  "66": [
+    "成语财务联审员",
+    "Double-specialty Certificate",
+    "两件商品的账算明白了；挖墙脚的意思没被你理解反。其他五个项目统一归为暂未开通功能，请勿催促。"
+  ],
+  "67": [
+    "同音·算账·词义三科特派员",
+    "Three-subject Specialist",
+    "枇杷和琵琶的关系没被你乱牵线；两件商品的账算明白了；挖墙脚的意思没被你理解反。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "68": [
+    "水域成语工程师",
+    "Double-specialty Certificate",
+    "船和石头的水位没难倒你；挖墙脚的意思没被你理解反。其他五个项目统一归为暂未开通功能，请勿催促。"
+  ],
+  "69": [
+    "同音·浮力·词义三科特派员",
+    "Three-subject Specialist",
+    "枇杷和琵琶的关系没被你乱牵线；船和石头的水位没难倒你；挖墙脚的意思没被你理解反。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "70": [
+    "算账·浮力·词义三科特派员",
+    "Three-subject Specialist",
+    "两件商品的账算明白了；船和石头的水位没难倒你；挖墙脚的意思没被你理解反。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "71": [
+    "旋转·副业·偏旁补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的四个有自己想法的箭头、硬币的副业申请、蜘蛛葡萄的偏旁暗号还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "72": [
+    "视觉验收监理",
+    "Double-specialty Certificate",
+    "四个箭头没把你转晕；挖墙脚的意思没被你理解反。其他五个项目统一归为暂未开通功能，请勿催促。"
+  ],
+  "73": [
+    "同音·旋转·词义三科特派员",
+    "Three-subject Specialist",
+    "枇杷和琵琶的关系没被你乱牵线；四个箭头没把你转晕；挖墙脚的意思没被你理解反。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "74": [
+    "算账·旋转·词义三科特派员",
+    "Three-subject Specialist",
+    "两件商品的账算明白了；四个箭头没把你转晕；挖墙脚的意思没被你理解反。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "75": [
+    "浮力·副业·偏旁补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的船上的那块石头、硬币的副业申请、蜘蛛葡萄的偏旁暗号还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "76": [
+    "浮力·旋转·词义三科特派员",
+    "Three-subject Specialist",
+    "船和石头的水位没难倒你；四个箭头没把你转晕；挖墙脚的意思没被你理解反。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "77": [
+    "算账·副业·偏旁补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的老板的亏损账单、硬币的副业申请、蜘蛛葡萄的偏旁暗号还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "78": [
+    "同音·副业·偏旁补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的枇杷琵琶的相亲局、硬币的副业申请、蜘蛛葡萄的偏旁暗号还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "79": [
+    "副业·偏旁双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独硬币的副业申请和蜘蛛葡萄的偏旁暗号没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "80": [
+    "跨界用途审计员",
+    "Double-specialty Certificate",
+    "雨伞和硬币的副业被你看穿；挖墙脚的意思没被你理解反。其他五个项目统一归为暂未开通功能，请勿催促。"
+  ],
+  "81": [
+    "同音·副业·词义三科特派员",
+    "Three-subject Specialist",
+    "枇杷和琵琶的关系没被你乱牵线；雨伞和硬币的副业被你看穿；挖墙脚的意思没被你理解反。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "82": [
+    "不正经商业审计员",
+    "Three-subject Specialist",
+    "两件商品的账算明白了；雨伞和硬币的副业被你看穿；挖墙脚的意思没被你理解反。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "83": [
+    "浮力·旋转·偏旁补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的船上的那块石头、四个有自己想法的箭头、蜘蛛葡萄的偏旁暗号还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "84": [
+    "浮力·副业·词义三科特派员",
+    "Three-subject Specialist",
+    "船和石头的水位没难倒你；雨伞和硬币的副业被你看穿；挖墙脚的意思没被你理解反。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "85": [
+    "算账·旋转·偏旁补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的老板的亏损账单、四个有自己想法的箭头、蜘蛛葡萄的偏旁暗号还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "86": [
+    "同音·旋转·偏旁补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的枇杷琵琶的相亲局、四个有自己想法的箭头、蜘蛛葡萄的偏旁暗号还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "87": [
+    "旋转·偏旁双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独四个有自己想法的箭头和蜘蛛葡萄的偏旁暗号没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "88": [
+    "旋转·副业·词义三科特派员",
+    "Three-subject Specialist",
+    "四个箭头没把你转晕；雨伞和硬币的副业被你看穿；挖墙脚的意思没被你理解反。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "89": [
+    "算账·浮力·偏旁补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的老板的亏损账单、船上的那块石头、蜘蛛葡萄的偏旁暗号还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "90": [
+    "同音·浮力·偏旁补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的枇杷琵琶的相亲局、船上的那块石头、蜘蛛葡萄的偏旁暗号还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "91": [
+    "浮力·偏旁双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独船上的那块石头和蜘蛛葡萄的偏旁暗号没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "92": [
+    "同音·算账·偏旁补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的枇杷琵琶的相亲局、老板的亏损账单、蜘蛛葡萄的偏旁暗号还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "93": [
+    "算账·偏旁双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独老板的亏损账单和蜘蛛葡萄的偏旁暗号没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "94": [
+    "同音·偏旁双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独枇杷琵琶的相亲局和蜘蛛葡萄的偏旁暗号没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "95": [
+    "汉字拆迁办待培训",
+    "Radical Review Pending",
+    "六道题都过，偏偏蜘蛛和葡萄把偏旁藏成功了。字看得挺多，拆得不够细。"
+  ],
+  "96": [
+    "汉字质检双料冠军",
+    "Double-specialty Certificate",
+    "蜘蛛葡萄的偏旁被你拆明白了；挖墙脚的意思没被你理解反。其他五个项目统一归为暂未开通功能，请勿催促。"
+  ],
+  "97": [
+    "语文课代表·硬核版",
+    "Three-subject Specialist",
+    "枇杷和琵琶的关系没被你乱牵线；蜘蛛葡萄的偏旁被你拆明白了；挖墙脚的意思没被你理解反。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "98": [
+    "算账·偏旁·词义三科特派员",
+    "Three-subject Specialist",
+    "两件商品的账算明白了；蜘蛛葡萄的偏旁被你拆明白了；挖墙脚的意思没被你理解反。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "99": [
+    "浮力·旋转·副业补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的船上的那块石头、四个有自己想法的箭头、硬币的副业申请还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "100": [
+    "浮力·偏旁·词义三科特派员",
+    "Three-subject Specialist",
+    "船和石头的水位没难倒你；蜘蛛葡萄的偏旁被你拆明白了；挖墙脚的意思没被你理解反。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "101": [
+    "算账·旋转·副业补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的老板的亏损账单、四个有自己想法的箭头、硬币的副业申请还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "102": [
+    "同音·旋转·副业补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的枇杷琵琶的相亲局、四个有自己想法的箭头、硬币的副业申请还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "103": [
+    "旋转·副业双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独四个有自己想法的箭头和硬币的副业申请没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "104": [
+    "旋转·偏旁·词义三科特派员",
+    "Three-subject Specialist",
+    "四个箭头没把你转晕；蜘蛛葡萄的偏旁被你拆明白了；挖墙脚的意思没被你理解反。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "105": [
+    "算账·浮力·副业补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的老板的亏损账单、船上的那块石头、硬币的副业申请还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "106": [
+    "同音·浮力·副业补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的枇杷琵琶的相亲局、船上的那块石头、硬币的副业申请还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "107": [
+    "浮力·副业双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独船上的那块石头和硬币的副业申请没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "108": [
+    "同音·算账·副业补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的枇杷琵琶的相亲局、老板的亏损账单、硬币的副业申请还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "109": [
+    "算账·副业双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独老板的亏损账单和硬币的副业申请没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "110": [
+    "同音·副业双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独枇杷琵琶的相亲局和硬币的副业申请没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "111": [
+    "说明书忠实用户",
+    "Manual Loyalist",
+    "六道题都没难住你，唯独不同意硬币兼职。说明书写什么就做什么，年度守规员工。"
+  ],
+  "112": [
+    "副业·偏旁·词义三科特派员",
+    "Three-subject Specialist",
+    "雨伞和硬币的副业被你看穿；蜘蛛葡萄的偏旁被你拆明白了；挖墙脚的意思没被你理解反。三项营业正常，另四项暂未取得正确答案的营业执照。"
+  ],
+  "113": [
+    "算账·浮力·旋转补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的老板的亏损账单、船上的那块石头、四个有自己想法的箭头还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "114": [
+    "同音·浮力·旋转补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的枇杷琵琶的相亲局、船上的那块石头、四个有自己想法的箭头还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "115": [
+    "浮力·旋转双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独船上的那块石头和四个有自己想法的箭头没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "116": [
+    "同音·算账·旋转补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的枇杷琵琶的相亲局、老板的亏损账单、四个有自己想法的箭头还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "117": [
+    "算账·旋转双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独老板的亏损账单和四个有自己想法的箭头没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "118": [
+    "同音·旋转双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独枇杷琵琶的相亲局和四个有自己想法的箭头没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "119": [
+    "理论过关，旋转待定",
+    "Rotation Pending",
+    "六道题都处理完了，最后还是被四个箭头绊了一跤。建议把试卷转过来再审。"
+  ],
+  "120": [
+    "同音·算账·浮力补丁待安装",
+    "Four-subject Generalist",
+    "七项里四项通过审核。剩下的枇杷琵琶的相亲局、老板的亏损账单、船上的那块石头还在排队等复核。系统基本正常，局部更新即可。"
+  ],
+  "121": [
+    "算账·浮力双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独老板的亏损账单和船上的那块石头没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "122": [
+    "同音·浮力双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独枇杷琵琶的相亲局和船上的那块石头没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "123": [
+    "地球物理临时访客",
+    "Physics Pending",
+    "六道题全过，偏偏石头不同意。地球物理部门发来一份待补签的协议。"
+  ],
+  "124": [
+    "同音·算账双项漏审官",
+    "Two-item Exemption",
+    "五项都通过，唯独枇杷琵琶的相亲局和老板的亏损账单没能顺利结案。本来快拿满分了，差点就让阅卷组失业。"
+  ],
+  "125": [
+    "财务部暂不录用",
+    "Finance Review Pending",
+    "六道题顺利通过，唯一出问题的是钱。公司决定继续营业，但暂不开放你的报销权限。"
+  ],
+  "126": [
+    "万物关系研究所所长",
+    "Connection Enthusiast",
+    "六道题都答对了，唯独不肯放过枇杷和琵琶。没关系的事也要给人家介绍对象，业务真够积极。"
+  ],
+  "127": [
     "在逃命题组成员",
     "Suspected Exam Author",
-    "五道题全对。经研究决定，暂不追究你疑似提前接触试卷的行为。阅卷组今日业绩为零。"
+    "七道题全部答对。经研究决定，暂不追究你疑似提前接触试卷的行为。阅卷组今日业绩为零。"
   ]
 };
 const $=id=>document.getElementById(id);let current=0,records=[],started=0,finished=false,reportData=null;const modal=$('modal');
 function node(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e;}
 function showScreen(id){for(const x of ['welcome','test','report'])$(x).hidden=x!==id;$('exit').hidden=id!=='test';window.scrollTo(0,0);}
 function start(){records=questions.map(()=>({first:null,last:null,attempts:[],revealed:false,firstMs:null,enteredAt:null}));current=0;started=Date.now();finished=false;reportData=null;showScreen('test');render();}
+function arrows(s){const wrap=node('span','arrowset');wrap.setAttribute('aria-label',s);const deg={'↑':0,'→':90,'↓':180,'←':270};for(const c of s.split(' ')){const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 30 30');svg.setAttribute('aria-hidden','true');const p=document.createElementNS(svg.namespaceURI,'path');p.setAttribute('d','M15 25 V5 M7 13 L15 5 L23 13');p.setAttribute('fill','none');p.setAttribute('stroke','currentColor');p.setAttribute('stroke-width','2.4');p.setAttribute('stroke-linecap','round');p.setAttribute('stroke-linejoin','round');p.setAttribute('transform',`rotate(${deg[c]} 15 15)`);svg.append(p);wrap.append(svg);}return wrap;}
 function answered(){return records.filter(r=>r.first!==null).length;}
-function render(){const q=questions[current],r=records[current];if(r.enteredAt===null)r.enteredAt=Date.now();$('status').textContent=`第 ${current+1} / 5 题`;$('progressText').textContent=`已作答 ${answered()} / 5`;$('progress').style.width=`${answered()*20}%`;$('progress').parentElement.setAttribute('aria-valuenow',answered());$('numbers').replaceChildren();records.forEach((v,i)=>{let b=node('button',`${i===current?'current ':''}${v.first!==null?'answered':''}`,String(i+1).padStart(2,'0'));b.setAttribute('aria-label',`第${i+1}题${v.first!==null?'，已作答':''}`);if(i===current)b.setAttribute('aria-current','step');b.onclick=()=>{current=i;render();};$('numbers').append(b);});const panel=$('question');panel.replaceChildren();const head=node('div','questionhead');head.append(node('span','eyebrow','单项选择题'),node('span','qid',`${String(current+1).padStart(2,'0')} / 05`));panel.append(head,node('div','stem',q.stem));const opts=node('div','opts');q.opts.forEach((text,i)=>{const b=node('button','opt'+(r.last===i?' selected':''));b.setAttribute('aria-pressed',String(r.last===i));b.append(node('span','letter',letters[i]));b.append(node('span','opttext',text));b.onclick=()=>choose(i);opts.append(b);});panel.append(opts);$('prev').disabled=current===0;$('next').textContent=current===4?'交卷 →':'下一题 →';$('navnote').textContent=current===4&&answered()<5?`还有 ${5-answered()} 道题未作答，交卷前请完成。`:'';}
-function choose(i){if(finished||modal.open)return;const q=questions[current],r=records[current];if(r.first===null){r.first=i;r.firstMs=Date.now()-r.enteredAt;}r.last=i;r.attempts.push(i);render();$('verdict').className='verdict'+(i===q.ans?'':' bad');$('verdict').textContent=i===q.ans?'答对了':'答错了';$('roast').textContent=q.roasts[i];$('correct').textContent=`参考答案：${letters[q.ans]} · ${q.opts[q.ans]}`;$('why').textContent=q.why;$('source').textContent=q.source;setReveal(false);$('reveal').hidden=!(i!==q.ans&&r.attempts.filter(x=>x!==q.ans).length>=2);$('continue').textContent=current===4?'交卷 →':'下一题 →';modal.showModal();document.body.classList.add('modal-open');$('close').focus();}
+function render(){const q=questions[current],r=records[current];if(r.enteredAt===null)r.enteredAt=Date.now();$('status').textContent=`第 ${current+1} / ${TOTAL} 题`;$('progressText').textContent=`已作答 ${answered()} / ${TOTAL}`;$('progress').style.width=`${answered()/TOTAL*100}%`;$('progress').parentElement.setAttribute('aria-valuenow',answered());$('numbers').replaceChildren();records.forEach((v,i)=>{let b=node('button',`${i===current?'current ':''}${v.first!==null?'answered':''}`,String(i+1).padStart(2,'0'));b.setAttribute('aria-label',`第${i+1}题${v.first!==null?'，已作答':''}`);if(i===current)b.setAttribute('aria-current','step');b.onclick=()=>{current=i;render();};$('numbers').append(b);});const panel=$('question');panel.replaceChildren();const head=node('div','questionhead');head.append(node('span','eyebrow','单项选择题'),node('span','qid',`${String(current+1).padStart(2,'0')} / ${String(TOTAL).padStart(2,'0')}`));panel.append(head,node('div','stem',q.stem));const opts=node('div','opts');q.opts.forEach((text,i)=>{const b=node('button','opt'+(r.last===i?' selected':''));b.setAttribute('aria-pressed',String(r.last===i));b.append(node('span','letter',letters[i]));if(q.art)b.append(arrows(text));else b.append(node('span','opttext',text));b.onclick=()=>choose(i);opts.append(b);});panel.append(opts);$('prev').disabled=current===0;$('next').textContent=current===TOTAL-1?'交卷 →':'下一题 →';$('navnote').textContent=current===TOTAL-1&&answered()<TOTAL?`还有 ${TOTAL-answered()} 道题未作答，交卷前请完成。`:'';}
+function choose(i){if(finished||modal.open)return;const q=questions[current],r=records[current];if(r.first===null){r.first=i;r.firstMs=Date.now()-r.enteredAt;}r.last=i;r.attempts.push(i);render();$('verdict').className='verdict'+(i===q.ans?'':' bad');$('verdict').textContent=i===q.ans?'答对了':'答错了';$('roast').textContent=q.roasts[i];$('correct').textContent=`参考答案：${letters[q.ans]} · ${q.opts[q.ans]}`;$('why').textContent=q.why;$('source').textContent=q.source;setReveal(false);$('reveal').hidden=!(i!==q.ans&&r.attempts.filter(x=>x!==q.ans).length>=2);$('continue').textContent=current===TOTAL-1?'交卷 →':'下一题 →';modal.showModal();document.body.classList.add('modal-open');$('close').focus();}
 function setReveal(open){if(open&&$('reveal').hidden)return;$('solution').hidden=!open;$('reveal').setAttribute('aria-expanded',String(open));$('reveal').textContent=open?'收起参考答案与解析 ▴':'查看参考答案与解析 ▾';if(open)records[current].revealed=true;}
 function closeModal(){if(modal.open)modal.close();document.body.classList.remove('modal-open');}
-function next(){closeModal();if(current<4){current++;render();window.scrollTo(0,0);}else if(answered()<5){current=records.findIndex(r=>r.first===null);render();$('navnote').textContent='请先完成这道未作答题。';window.scrollTo(0,0);}else finish();}
-function getBadges(mask){let a=[];if(records.every(r=>r.first===2))a.push('C位出道');if(records.every(r=>r.firstMs!==null&&r.firstMs<3000))a.push('闪电交卷');if(records.some(r=>new Set(r.attempts).size===4))a.push('穷举法高级工程师');if(records.some((r,i)=>{const firstCorrect=r.attempts.indexOf(questions[i].ans);return firstCorrect>=0&&new Set(r.attempts.slice(0,firstCorrect)).size===3;}))a.push('精准避开正确答案');if(records.every(r=>!r.revealed))a.push('不接受组织教育');if(records.every(r=>r.revealed))a.push('解析全勤奖');if(mask===0)a.push('反向满分');if(mask===31)a.push('阅卷组头号嫌疑人');return a;}
-function finish(){if(answered()!==5||finished)return;finished=true;let mask=0;records.forEach((r,i)=>{if(r.first===questions[i].ans)mask|=1<<i;});const n=records.filter((r,i)=>r.first===questions[i].ans).length;const finalN=records.filter((r,i)=>r.last===questions[i].ans).length;const [title,en,comment]=awards[mask];const badges=getBadges(mask);const serial=String(Math.floor(Math.random()*900000)+100000);const date=new Date().toLocaleDateString('zh-CN');reportData={n,finalN,title,en,comment,badges,serial,date};$('serial').textContent=`试卷编号 NO.${serial}`;$('date').textContent=`评阅日期 ${date}`;$('score').replaceChildren(document.createTextNode(String(n*20)+' '),node('small','', '/ 100'));$('scoreNote').textContent=`首次答对 ${n} / 5 题 · 重选后 ${finalN} / 5 题`;$('award').textContent=title;$('awardEn').textContent=en;$('comment').textContent=comment;$('ratings').replaceChildren();questions.forEach((q,i)=>{const ok=records[i].first===q.ans;const tr=node('tr');tr.append(node('td','',q.cat),node('td',ok?'right':'wrong',(ok?'✓ ':'× ')+(ok?q.pass:q.fail)));$('ratings').append(tr);});$('badges').replaceChildren();badges.forEach(b=>$('badges').append(node('span','badge',b)));$('badgesArea').hidden=!badges.length;$('copyStatus').textContent='';$('reviewItems').replaceChildren();questions.forEach((q,i)=>{let r=records[i];let item=node('div','reviewitem');item.append(node('strong','',`${i+1}. ${q.cat}`),node('p','',q.stem),node('p',r.first===q.ans?'right':'wrong',`首次选择：${letters[r.first]} · ${q.opts[r.first]}（${r.first===q.ans?'正确':'错误'}）`),node('p','hint',`最终选择：${letters[r.last]} · ${q.opts[r.last]}`),node('p','',q.roasts[r.first]));let d=node('details');d.append(node('summary','','展开参考答案'),node('p','right',`参考答案：${letters[q.ans]} · ${q.opts[q.ans]}`),node('p','',q.why),node('p','hint',q.source));item.append(d);$('reviewItems').append(item);});document.querySelector('.review').open=false;showScreen('report');}
-async function copy(){if(!reportData)return;const d=reportData;const txt=`脑洞游乐场 · 文字脑洞成绩单\n首次成绩：${d.n*20}/100（${d.n}/5）\n系统认证：${d.title}\n阅卷评语：${d.comment}\n${d.badges.length?'附加成就：'+d.badges.join('、')+'\n':''}纯属娱乐，不代表实际能力。`;try{if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(txt);else{const t=node('textarea');t.value=txt;t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();if(!ok)throw Error('copy');}$('copyStatus').textContent='成绩单文字已复制。';}catch(e){$('copyStatus').textContent='浏览器不支持直接复制，可截图分享成绩单。';}}
+function next(){closeModal();if(current<TOTAL-1){current++;render();window.scrollTo(0,0);}else if(answered()<TOTAL){current=records.findIndex(r=>r.first===null);render();$('navnote').textContent='请先完成这道未作答题。';window.scrollTo(0,0);}else finish();}
+function getBadges(mask){let a=[];if(records.every(r=>r.first===2))a.push('C位出道');if(records.every(r=>r.firstMs!==null&&r.firstMs<3000))a.push('闪电交卷');if(records.some(r=>new Set(r.attempts).size===4))a.push('穷举法高级工程师');if(records.some((r,i)=>{const firstCorrect=r.attempts.indexOf(questions[i].ans);return firstCorrect>=0&&new Set(r.attempts.slice(0,firstCorrect)).size===3;}))a.push('精准避开正确答案');if(records.every(r=>!r.revealed))a.push('不接受组织教育');if(records.every(r=>r.revealed))a.push('解析全勤奖');if(mask===0)a.push('反向满分');if(mask===(1<<TOTAL)-1)a.push('阅卷组头号嫌疑人');return a;}
+function finish(){if(answered()!==TOTAL||finished)return;finished=true;let mask=0;records.forEach((r,i)=>{if(r.first===questions[i].ans)mask|=1<<i;});const n=records.filter((r,i)=>r.first===questions[i].ans).length;const finalN=records.filter((r,i)=>r.last===questions[i].ans).length;const [title,en,comment]=awards[mask];const badges=getBadges(mask);const serial=String(Math.floor(Math.random()*900000)+100000);const date=new Date().toLocaleDateString('zh-CN');reportData={n,finalN,title,en,comment,badges,serial,date};$('serial').textContent=`试卷编号 NO.${serial}`;$('date').textContent=`评阅日期 ${date}`;$('score').replaceChildren(document.createTextNode(String(points(n))+' '),node('small','', '/ 100'));$('scoreNote').textContent=`首次答对 ${n} / ${TOTAL} 题 · 重选后 ${finalN} / ${TOTAL} 题`;$('award').textContent=title;$('awardEn').textContent=en;$('comment').textContent=comment;$('ratings').replaceChildren();questions.forEach((q,i)=>{const ok=records[i].first===q.ans;const tr=node('tr');tr.append(node('td','',q.cat),node('td',ok?'right':'wrong',(ok?'✓ ':'× ')+(ok?q.pass:q.fail)));$('ratings').append(tr);});$('badges').replaceChildren();badges.forEach(b=>$('badges').append(node('span','badge',b)));$('badgesArea').hidden=!badges.length;$('copyStatus').textContent='';$('reviewItems').replaceChildren();questions.forEach((q,i)=>{let r=records[i];let item=node('div','reviewitem');item.append(node('strong','',`${i+1}. ${q.cat}`),node('p','',q.stem),node('p',r.first===q.ans?'right':'wrong',`首次选择：${letters[r.first]} · ${q.opts[r.first]}（${r.first===q.ans?'正确':'错误'}）`),node('p','hint',`最终选择：${letters[r.last]} · ${q.opts[r.last]}`),node('p','',q.roasts[r.first]));let d=node('details');d.append(node('summary','','展开参考答案'),node('p','right',`参考答案：${letters[q.ans]} · ${q.opts[q.ans]}`),node('p','',q.why),node('p','hint',q.source));item.append(d);$('reviewItems').append(item);});document.querySelector('.review').open=false;showScreen('report');}
+async function copy(){if(!reportData)return;const d=reportData;const txt=`脑洞游乐场 · 趣味行测成绩单\n首次成绩：${points(d.n)}/100（${d.n}/${TOTAL}）\n系统认证：${d.title}\n阅卷评语：${d.comment}\n${d.badges.length?'附加成就：'+d.badges.join('、')+'\n':''}纯属娱乐，不代表实际能力。`;try{if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(txt);else{const t=node('textarea');t.value=txt;t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();if(!ok)throw Error('copy');}$('copyStatus').textContent='成绩单文字已复制。';}catch(e){$('copyStatus').textContent='浏览器不支持直接复制，可截图分享成绩单。';}}
 $('start').onclick=start;$('restart').onclick=start;$('exit').onclick=()=>{if(confirm('退出后，本轮答题记录将清空。确定退出？')){closeModal();showScreen('welcome');}};$('prev').onclick=()=>{if(current>0){current--;render();}};$('next').onclick=next;$('continue').onclick=next;$('retry').onclick=closeModal;$('close').onclick=closeModal;$('reveal').onclick=()=>setReveal($('solution').hidden);modal.addEventListener('close',()=>document.body.classList.remove('modal-open'));modal.addEventListener('cancel',()=>document.body.classList.remove('modal-open'));$('copy').onclick=copy;$('print').onclick=()=>window.print();
 </script></body></html>
